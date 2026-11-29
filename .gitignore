@@ -1,0 +1,19 @@
+# Node / React / Express
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.log
+
+# Python / ML service
+ml-service/.venv/
+ml-service/__pycache__/
+*.pyc
+*.pyo
+
+# Uploads & OS files
+backend/uploads/*
+!backend/uploads/.gitkeep
+.DS_Store
+Thumbs.db
