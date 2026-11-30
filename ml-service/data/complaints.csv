@@ -1,0 +1,241 @@
+text,category,priority
+"Ceiling fan fell partially loose in Hostel Block A room 204",Hostel,High
+"Main hostel gate lock is broken and anyone can enter at night",Hostel,High
+"Window glass shattered in Boys Hostel 2nd floor after storm",Hostel,High
+"Room door latch jammed from inside in Hostel C room 401",Hostel,High
+"Balcony railing is loose on 3rd floor of Hostel Block B",Hostel,High
+"Bunk bed ladder broken in Hostel Block D room 102",Hostel,High
+"Stray dogs entering ground floor corridor of Hostel A",Hostel,High
+"Roof leaking inside Hostel Block C room 315 during rain",Hostel,High
+"Fire extinguisher missing from Hostel Block B 1st floor",Hostel,High
+"Emergency exit door blocked by broken furniture in Hostel D",Hostel,High
+"Ceiling plaster chunk fell near bed in Hostel A room 108",Hostel,High
+"Main staircase handrail detached in Girls Hostel",Hostel,High
+"Snake spotted near Hostel C back entrance bushes",Hostel,High
+"Broken glass pane on Hostel A 3rd floor corridor window",Hostel,High
+"Broken mosquito mesh on hostel room 118 window",Hostel,Medium
+"Almirah lock is not working in Hostel Block A room 310",Hostel,Medium
+"Plaster peeling off ceiling in Hostel B room 209",Hostel,Medium
+"Hostel mess dining bench leg is broken",Hostel,Medium
+"Hostel room key duplicate request not processed for a week",Hostel,Medium
+"Hostel corridor tiles cracked near staircase",Hostel,Medium
+"Hostel laundry area shelf collapsed",Hostel,Medium
+"Sliding window track stuck in Hostel D room 212",Hostel,Medium
+"Common room cooler fan making loud grinding noise",Hostel,Medium
+"Hostel main notice board hinge loose",Hostel,Medium
+"Hostel gym bench padding torn and metal exposed",Hostel,Medium
+"Hostel warden intercom phone not connecting to gate",Hostel,Medium
+"Door closer hydraulic leaking oil in Hostel C",Hostel,Medium
+"Bedside shelf bracket loose in Hostel B room 114",Hostel,Medium
+"Cupboard door hinge broken in room 112 hostel B",Hostel,Low
+"Study table in hostel room 308 is wobbly and needs repair",Hostel,Low
+"Mattress in hostel room 105 is torn and uncomfortable",Hostel,Low
+"Bed frame squeaking loudly in Girls Hostel room 219",Hostel,Low
+"Curtain rod came off in hostel room 225",Hostel,Low
+"Hostel common room TV remote and chairs damaged",Hostel,Low
+"Door stopper missing in hostel room 414",Hostel,Low
+"Broken mirror in Girls Hostel washroom area",Hostel,Low
+"Hostel warden notice board glass cracked",Hostel,Low
+"Paint chipped on Hostel A room 203 wall",Hostel,Low
+"Pillow cover replacement pending in Hostel D",Hostel,Low
+"Towel hanger loose in Hostel B room 309",Hostel,Low
+"Wi-Fi is not working in Block D at all since morning",Wi-Fi,High
+"Zero internet connectivity in Computer Lab 2 during practical exam",Wi-Fi,High
+"Router in 3rd floor academic wing has red blinking light",Wi-Fi,High
+"Internet outage across entire Engineering Block",Wi-Fi,High
+"Access point hanging by cable in 2nd floor corridor",Wi-Fi,High
+"Campus DNS failing to resolve college LMS website",Wi-Fi,High
+"Entire hostel wing lost internet after power cut",Wi-Fi,High
+"Server room network switch down cutting off all lab PCs",Wi-Fi,High
+"Exam portal unreachable on campus Wi-Fi during online quiz",Wi-Fi,High
+"Core router offline in Boys Hostel Block A",Wi-Fi,High
+"Wi-Fi authentication server returning 502 error for all students",Wi-Fi,High
+"Fiber link snapped near Main Gate cutting campus internet",Wi-Fi,High
+"No internet in Electronics Lab during viva evaluation",Wi-Fi,High
+"Campus Wi-Fi keeps disconnecting every five minutes in Hostel B",Wi-Fi,Medium
+"Library Wi-Fi speed is extremely slow for downloading PDFs",Wi-Fi,Medium
+"Cannot log in to college Wi-Fi portal with student ID",Wi-Fi,Medium
+"Wi-Fi signal dead zone in Hostel Block A ground floor",Wi-Fi,Medium
+"Ethernet port not working in CS seminar hall",Wi-Fi,Medium
+"Campus network blocks GitHub and package downloads",Wi-Fi,Medium
+"Wi-Fi router switched off in Girls Hostel study room",Wi-Fi,Medium
+"Student portal Wi-Fi password reset page throwing timeout",Wi-Fi,Medium
+"Cannot connect laptop to eduroam or campus wifi SSID",Wi-Fi,Medium
+"Lan cable damaged in BTech 3rd year lab",Wi-Fi,Medium
+"Router power adapter missing in Hostel C 1st floor",Wi-Fi,Medium
+"Frequent ping spikes on hostel Wi-Fi during online lectures",Wi-Fi,Medium
+"MAC address registration page failing to save laptop",Wi-Fi,Medium
+"Classroom smartboard cannot connect to campus Wi-Fi",Wi-Fi,Medium
+"Weak Wi-Fi reception in lecture hall 104",Wi-Fi,Low
+"Slow upload speed on campus Wi-Fi in project lab",Wi-Fi,Low
+"Packet loss and lag on hostel Wi-Fi during evening classes",Wi-Fi,Low
+"No Wi-Fi coverage near cafeteria seating area",Wi-Fi,Low
+"Wi-Fi login keeps asking for authentication repeatedly",Wi-Fi,Low
+"Slow Wi-Fi bandwidth in seminar room during webinar",Wi-Fi,Low
+"Guest Wi-Fi voucher expired early for workshop visitors",Wi-Fi,Low
+"Wi-Fi signal weak on Hostel B terrace",Wi-Fi,Low
+"Dorm room 318 gets only one bar of Wi-Fi signal",Wi-Fi,Low
+"Wi-Fi captive portal page loads slowly on mobile",Wi-Fi,Low
+"Garden bench area outside library has no Wi-Fi signal",Wi-Fi,Low
+"Hostel mess hall Wi-Fi drops occasionally",Wi-Fi,Low
+"Wifi speed throttled after midnight in Hostel C",Wi-Fi,Low
+"Sparking switchboard in Hostel Block B 2nd floor corridor",Electricity,High
+"Burning smell coming from main electrical panel near Lab 1",Electricity,High
+"Exposed live wires hanging near staircase in Academic Block",Electricity,High
+"Complete power outage in Girls Hostel since 2 AM",Electricity,High
+"Short circuit tripped MCB repeatedly in room 215",Electricity,High
+"Backup generator failed to start during power cut in exam hall",Electricity,High
+"Street light outside Boys Hostel gate is not working at night",Electricity,High
+"Water cooler plug point sparking when switched on",Electricity,High
+"Voltage fluctuation damaging laptop chargers in Hostel D",Electricity,High
+"Emergency exit light dead in Block B basement",Electricity,High
+"Lift stopped working due to power fault in Academic Block",Electricity,High
+"Extension board burnt in Electronics Lab",Electricity,High
+"Electric shock felt on metal railing near power box",Electricity,High
+"Transformer fuse blew behind Engineering Block",Electricity,High
+"Two ceiling fans not working in Lecture Hall 3",Electricity,Medium
+"AC unit in Seminar Hall blowing warm air only",Electricity,Medium
+"Projector power outlet loose in Room 109",Electricity,Medium
+"Switchboard cover missing in Classroom 105",Electricity,Medium
+"Classroom smartboard power cable cut",Electricity,Medium
+"Lab UPS battery beeping continuously without backup",Electricity,Medium
+"Hallway timer switch stuck leaving lights off at dusk",Electricity,Medium
+"Hostel corridor inverter not switching on during outage",Electricity,Medium
+"3-phase power socket dead in Mechanical Workshop",Electricity,Medium
+"Classroom 305 fan regulator broken running at full speed only",Electricity,Medium
+"Air conditioner dripping and tripping breaker in Computer Lab 1",Electricity,Medium
+"Canteen refrigerator power socket loose and overheating",Electricity,Medium
+"Gym treadmill power outlet not supplying current",Electricity,Medium
+"Tube light flickering in Classroom 202",Electricity,Low
+"Socket near study desk in room 304 is not giving power",Electricity,Low
+"Corridor light fused on 4th floor of Hostel A",Electricity,Low
+"Charging socket broken in Library reading room",Electricity,Low
+"Exhaust fan in hostel washroom stopped spinning",Electricity,Low
+"Desk lamp bulb fused in Hostel C room 201",Electricity,Low
+"Washroom bulb not working on 2nd floor",Electricity,Low
+"Balcony light switch stiff in Hostel B room 110",Electricity,Low
+"Indicator LED on room 208 switchboard not glowing",Electricity,Low
+"Night lamp holder cracked in Hostel D room 302",Electricity,Low
+"Notice board spotlight fused near reception",Electricity,Low
+"Parking shed tubelight dim and needs replacement",Electricity,Low
+"AC remote sensor not responding in Auditorium",Electricity,Low
+"Water leakage in hostel room 208 bathroom pipe",Water,High
+"No drinking water in Hostel Block A water cooler since yesterday",Water,High
+"Main water pipe burst near canteen flooding walkway",Water,High
+"Muddy dirty water coming from hostel taps this morning",Water,High
+"No water supply in Girls Hostel washrooms",Water,High
+"Drainage clogged in Hostel C bathroom causing water logging",Water,High
+"RO water cooler leaking onto corridor floor creating slip hazard",Water,High
+"Water tank lid missing on Hostel C terrace",Water,High
+"Zero water supply in mess kitchen area",Water,High
+"Hot water pipe leaking boiling water in Hostel A bathroom",Water,High
+"Sewage water backing up into ground floor washroom",Water,High
+"Contaminated foul smelling water from Block D drinking fountain",Water,High
+"Main pump motor failed leaving Boys Hostel without water",Water,High
+"Tap leaking continuously in 3rd floor washroom",Water,Medium
+"Water purifier filter needs replacement in Academic Block",Water,Medium
+"Overhead tank overflowing on Hostel B roof",Water,Medium
+"Flush tank not filling in 1st floor men washroom",Water,Medium
+"Warm water geyser not working in winter in Hostel A",Water,Medium
+"Water pressure very low on 4th floor of Hostel D",Water,Medium
+"Rainwater pooling near main academic entrance",Water,Medium
+"Urinal sensor tap stuck open wasting water",Water,Medium
+"Water cooler taste smells metallic in Block B",Water,Medium
+"Bathroom floor trap choked in Hostel B room 206",Water,Medium
+"Lab sink drain pipe leaking onto floor in Biology Lab",Water,Medium
+"Water cooler cooling compressor not working in Block C",Water,Medium
+"Jet spray pipe leaking in 2nd floor washroom",Water,Medium
+"Drinking water dispenser cold tap broken near library",Water,Low
+"Broken tap handle in Ground Floor washroom",Water,Low
+"Washbasin pipe dripping in Chemistry Lab",Water,Low
+"Bathroom shower head broken in Hostel room 114",Water,Low
+"Slow drainage in hostel balcony drain",Water,Low
+"Pipe joint dripping behind Boys Hostel laundry",Water,Low
+"Garden sprinkler pipe leaking near basketball court",Water,Low
+"Soap dish and tap aerator missing in washroom 102",Water,Low
+"Sink stopper stuck in Hostel C common washroom",Water,Low
+"Cooler drain tray overflowing slightly near workshop",Water,Low
+"Washroom faucet loose in Faculty Annex",Water,Low
+"Low water flow in ground floor tap near sports room",Water,Low
+"Outside handwash tap handle stiff",Water,Low
+"Tap washer worn out causing mild drip in Hostel D",Water,Low
+"Library AC not working making reading hall suffocating",Library,High
+"Digital library IEEE portal login not working",Library,High
+"Water leakage near library magazine rack damaging books",Library,High
+"Short circuit smell near library server rack",Library,High
+"Fire alarm panel beeping inside library basement archive",Library,High
+"Broken glass door at library main entrance",Library,High
+"Library Wi-Fi and all OPAC terminals completely down",Library,High
+"Ceiling tile sagging above library computer section",Library,High
+"Emergency exit locked inside 2nd floor reading hall",Library,High
+"Power failure in library evening shift leaving hall dark",Library,High
+"Required Data Structures textbooks missing from library shelf",Library,Medium
+"Library computer terminal 4 showing blue screen error",Library,Medium
+"Barcode scanner at library issue counter is broken",Library,Medium
+"Book return fine wrongly charged on my library account",Library,Medium
+"Library quiet zone has loud construction noise outside",Library,Medium
+"New semester syllabus textbooks not yet stocked in library",Library,Medium
+"Student ID card not scanning at library entry gate",Library,Medium
+"Library OPAC search kiosk frozen and unresponsive",Library,Medium
+"Reading hall fans making loud rattling sound",Library,Medium
+"Library seating overcrowded during exam week",Library,Medium
+"E-journal proxy access failing from off-campus",Library,Medium
+"Book drop box jammed at library entrance",Library,Medium
+"Reference section locker keys missing",Library,Medium
+"Study carrel desk dividers loose in silent zone",Library,Medium
+"Old torn pages in Operating Systems reference book",Library,Low
+"Several chairs in reading room have broken armrests",Library,Low
+"Library printer out of toner for last three days",Library,Low
+"Lighting too dim in back row of library study hall",Library,Low
+"Previous year question papers folder missing from reference desk",Library,Low
+"Dusty bookshelves on 2nd floor archive section",Library,Low
+"Power socket under library study table not working",Library,Low
+"Library closing announcement speaker broken",Library,Low
+"Waitlisted book return notification not received",Library,Low
+"Missing volume 2 of Machine Learning reference set",Library,Low
+"Magazine rack labels peeled off in periodical corner",Library,Low
+"Newspaper stand missing today's English daily",Library,Low
+"Chair wheel broken at computer station 9",Library,Low
+"Library feedback register pen missing",Library,Low
+"Book trolley squeaking loudly in silent hall",Library,Low
+"Bookmark slips out of stock at issue desk",Library,Low
+"Washrooms on 2nd floor of Academic Block have not been cleaned",Cleanliness,High
+"Garbage bin overflowing outside Boys Hostel entrance",Cleanliness,High
+"Dead rat smell near back staircase of Block C",Cleanliness,High
+"Mosquito breeding in stagnant water behind Hostel D",Cleanliness,High
+"Hostel common bathroom floor slippery and dirty",Cleanliness,High
+"Overflowing sanitary bin in Girls Hostel washroom",Cleanliness,High
+"Food waste rotting behind mess kitchen area",Cleanliness,High
+"Bad odor coming from clogged washroom drain in Block D",Cleanliness,High
+"Broken glass pieces lying near basketball court",Cleanliness,High
+"Vomiting mess uncleaned near Boys Hostel staircase",Cleanliness,High
+"Stray animal waste inside ground floor academic corridor",Cleanliness,High
+"Blocked toilet overflowing in 1st floor washroom",Cleanliness,High
+"Rotting garbage pile attracting flies near canteen back door",Cleanliness,High
+"Chemical spill residue not cleaned in Chemistry Lab floor",Cleanliness,High
+"Canteen tables sticky and food waste left uncleaned",Cleanliness,Medium
+"Dirty mop water left in hallway near Room 108",Cleanliness,Medium
+"Pigeon droppings on 3rd floor balcony corridor",Cleanliness,Medium
+"Blocked dustbin chute in Hostel Block B",Cleanliness,Medium
+"Unclean drinking water fountain tray in Library",Cleanliness,Medium
+"Stains on auditorium carpet before annual event",Cleanliness,Medium
+"Washbasin clogged with debris in Ground Floor toilet",Cleanliness,Medium
+"Mess dining hall floor greasy after lunch hour",Cleanliness,Medium
+"Overflowing paper bin outside Computer Lab 3",Cleanliness,Medium
+"Fungus growth on damp washroom wall in Hostel A",Cleanliness,Medium
+"Water cooler outer tray slimy and unwashed in Block A",Cleanliness,Medium
+"Trash bags torn open by dogs near Hostel C gate",Cleanliness,Medium
+"Uncleaned food trays stacked in canteen corner",Cleanliness,Medium
+"Corridor floor muddy and unswept in Ground Floor Block A",Cleanliness,Low
+"Dustbins missing in Lecture Hall 201 and 202",Cleanliness,Low
+"Chalk dust and trash piled up under classroom benches",Cleanliness,Low
+"Spider webs and dust on ceiling corners of Seminar Hall",Cleanliness,Low
+"Paper cups and wrappers littered across campus lawn",Cleanliness,Low
+"Classroom whiteboard stained and eraser missing",Cleanliness,Low
+"Lab benches dusty after weekend maintenance",Cleanliness,Low
+"Plastic waste dumped beside parking shed",Cleanliness,Low
+"Dry leaves piled up near main auditorium steps",Cleanliness,Low
+"Cobwebs around exhaust fan in Hostel B corridor",Cleanliness,Low
+"Dusty window blinds in Lecture Hall 204",Cleanliness,Low
+"Chalk powder spilled on podium in Room 106",Cleanliness,Low
+"Old event posters peeling off notice wall",Cleanliness,Low
