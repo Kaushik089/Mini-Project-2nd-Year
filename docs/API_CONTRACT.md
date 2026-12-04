@@ -1,128 +1,43 @@
-# ResolveNow API Contract (Shared Across Teams)
+# ResolveNow API Contract (v2)
 
 Base Backend URL: `http://localhost:5000`
 Base ML Service URL: `http://127.0.0.1:8000`
 
----
+## Departments
+`IT Department`, `Electrical Department`, `Civil Department`, `Mechanical Department`, `Hostel Department`, `Library Department`, `Transport Department`, `Maintenance Department`, `Medical Department`, `Sanitation & Cleanliness`
 
-## 1. Auth Endpoints (Express)
+## Priority Levels
+`Critical` (Medical emergencies), `High`, `Medium`, `Low`
 
-### `POST /api/auth/register`
-Request JSON:
-```json
-{
-  "name": "Aryan Yadav",
-  "email": "aryan@college.edu",
-  "password": "password123",
-  "roll_no": "12515500100"
-}
-```
-Response `201`:
-```json
-{
-  "token": "<jwt>",
-  "user": { "id": 1, "name": "Aryan Yadav", "email": "aryan@college.edu", "roll_no": "12515500100", "role": "student" }
-}
-```
+## Auth & Roles
+- `POST /api/auth/register` (`student` | `teacher`)
+- `POST /api/auth/login` (`student` | `teacher` | `department_worker` | `medical_staff` | `admin`)
+- `GET /api/auth/me`
 
-### `POST /api/auth/login`
-Request JSON:
-```json
-{
-  "email": "aryan@college.edu",
-  "password": "password123"
-}
-```
-Response `200`: `{ "token": "<jwt>", "user": { ... } }`
+## ML Service (FastAPI)
+- `GET /health`
+- `GET /metrics` — real held-out test metrics for Department, Medical Urgency (`critical_recall`), and General Priority classifiers
+- `POST /predict` — `{ title, description, is_emergency }` → `{ department, category, category_confidence, classification_source, department_confident, priority, priority_confidence, priority_source }`
 
-### `GET /api/auth/me`
-Header: `Authorization: Bearer <jwt>`
-Response `200`: `{ "user": { "id": 1, "name": "...", "email": "...", "roll_no": "...", "role": "student" } }`
+## Student / Teacher Endpoints
+- `GET /api/complaints/departments`
+- `POST /api/complaints/preview` — AI department & priority suggestion before submission
+- `POST /api/complaints` — `multipart/form-data` (`title`, `description`, `location`, `department_id`, `is_emergency`, `photo`)
+- `GET /api/complaints/my`
+- `GET /api/complaints/:id` and `GET /api/complaints/:id/history`
 
----
+## Medical Staff & Department Worker Endpoints
+- `GET /api/department/complaints`
+- `PATCH /api/department/complaints/:id` — `multipart/form-data` (`status`, `priority`, `priority_reason`, `admin_remarks`, `treatment_details`, `attachment`)
 
-## 2. ML Service Endpoint (FastAPI — Surendra)
+## Notifications
+- `GET /api/notifications/my`
+- `PATCH /api/notifications/read-all`
+- `PATCH /api/notifications/:id/read`
 
-### `POST /predict`
-Request JSON:
-```json
-{
-  "title": "Sparking switchboard in Hostel Block B",
-  "description": "Electric sparks coming out of 2nd floor corridor switchboard"
-}
-```
-Response `200`:
-```json
-{
-  "category": "Electricity",
-  "category_confidence": 0.91,
-  "priority": "High",
-  "priority_confidence": 0.95,
-  "priority_source": "rule_override"
-}
-```
-Valid categories: `Hostel`, `Wi-Fi`, `Electricity`, `Water`, `Library`, `Cleanliness`
-Valid priorities: `Low`, `Medium`, `High`
-
----
-
-## 3. Student Complaint Endpoints (Express — Day 2)
-
-### `POST /api/complaints`
-Header: `Authorization: Bearer <jwt>`
-Content-Type: `multipart/form-data`
-Fields: `title` (string), `description` (string), `location` (optional string), `photo` (optional file)
-Response `201`:
-```json
-{
-  "complaint": {
-    "id": 10,
-    "title": "...",
-    "description": "...",
-    "location": "Block D",
-    "photo_path": "/uploads/1732888000-photo.jpg",
-    "predicted_category": "Wi-Fi",
-    "category_confidence": 0.89,
-    "predicted_priority": "Medium",
-    "priority_confidence": 0.84,
-    "priority_source": "ml",
-    "department_name": "Wi-Fi",
-    "status": "Pending",
-    "created_at": "..."
-  }
-}
-```
-
-### `GET /api/complaints/my`
-Header: `Authorization: Bearer <jwt>`
-Response `200`: `{ "complaints": [ ... ] }`
-
----
-
-## 4. Admin Endpoints (Express — Day 3)
-
-### `GET /api/admin/complaints?category=&priority=&status=`
-Header: `Authorization: Bearer <admin-jwt>`
-Sorted by priority (`High` → `Medium` → `Low`), then newest first.
-
-### `PATCH /api/admin/complaints/:id`
-Header: `Authorization: Bearer <admin-jwt>`
-Request JSON:
-```json
-{
-  "status": "In Progress",
-  "department_id": 3,
-  "admin_remarks": "Electrician dispatched"
-}
-```
-
-### `GET /api/admin/analytics`
-Header: `Authorization: Bearer <admin-jwt>`
-Response `200`:
-```json
-{
-  "summary": { "total": 24, "pending": 8, "in_progress": 6, "resolved": 10, "high_priority": 5 },
-  "by_category": [{ "category": "Wi-Fi", "count": 7 }],
-  "by_priority": [{ "priority": "High", "count": 5 }]
-}
-```
+## Admin Endpoints
+- `GET /api/admin/departments` and `GET /api/admin/staff`
+- `GET /api/admin/complaints` and `PATCH /api/admin/complaints/:id`
+- `GET /api/admin/analytics`
+- `GET /api/admin/medical-monitoring`
+- `GET /api/admin/ai-metrics`
