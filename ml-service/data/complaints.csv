@@ -1,241 +1,1066 @@
-text,category,priority
-"Ceiling fan fell partially loose in Hostel Block A room 204",Hostel,High
-"Main hostel gate lock is broken and anyone can enter at night",Hostel,High
-"Window glass shattered in Boys Hostel 2nd floor after storm",Hostel,High
-"Room door latch jammed from inside in Hostel C room 401",Hostel,High
-"Balcony railing is loose on 3rd floor of Hostel Block B",Hostel,High
-"Bunk bed ladder broken in Hostel Block D room 102",Hostel,High
-"Stray dogs entering ground floor corridor of Hostel A",Hostel,High
-"Roof leaking inside Hostel Block C room 315 during rain",Hostel,High
-"Fire extinguisher missing from Hostel Block B 1st floor",Hostel,High
-"Emergency exit door blocked by broken furniture in Hostel D",Hostel,High
-"Ceiling plaster chunk fell near bed in Hostel A room 108",Hostel,High
-"Main staircase handrail detached in Girls Hostel",Hostel,High
-"Snake spotted near Hostel C back entrance bushes",Hostel,High
-"Broken glass pane on Hostel A 3rd floor corridor window",Hostel,High
-"Broken mosquito mesh on hostel room 118 window",Hostel,Medium
-"Almirah lock is not working in Hostel Block A room 310",Hostel,Medium
-"Plaster peeling off ceiling in Hostel B room 209",Hostel,Medium
-"Hostel mess dining bench leg is broken",Hostel,Medium
-"Hostel room key duplicate request not processed for a week",Hostel,Medium
-"Hostel corridor tiles cracked near staircase",Hostel,Medium
-"Hostel laundry area shelf collapsed",Hostel,Medium
-"Sliding window track stuck in Hostel D room 212",Hostel,Medium
-"Common room cooler fan making loud grinding noise",Hostel,Medium
-"Hostel main notice board hinge loose",Hostel,Medium
-"Hostel gym bench padding torn and metal exposed",Hostel,Medium
-"Hostel warden intercom phone not connecting to gate",Hostel,Medium
-"Door closer hydraulic leaking oil in Hostel C",Hostel,Medium
-"Bedside shelf bracket loose in Hostel B room 114",Hostel,Medium
-"Cupboard door hinge broken in room 112 hostel B",Hostel,Low
-"Study table in hostel room 308 is wobbly and needs repair",Hostel,Low
-"Mattress in hostel room 105 is torn and uncomfortable",Hostel,Low
-"Bed frame squeaking loudly in Girls Hostel room 219",Hostel,Low
-"Curtain rod came off in hostel room 225",Hostel,Low
-"Hostel common room TV remote and chairs damaged",Hostel,Low
-"Door stopper missing in hostel room 414",Hostel,Low
-"Broken mirror in Girls Hostel washroom area",Hostel,Low
-"Hostel warden notice board glass cracked",Hostel,Low
-"Paint chipped on Hostel A room 203 wall",Hostel,Low
-"Pillow cover replacement pending in Hostel D",Hostel,Low
-"Towel hanger loose in Hostel B room 309",Hostel,Low
-"Wi-Fi is not working in Block D at all since morning",Wi-Fi,High
-"Zero internet connectivity in Computer Lab 2 during practical exam",Wi-Fi,High
-"Router in 3rd floor academic wing has red blinking light",Wi-Fi,High
-"Internet outage across entire Engineering Block",Wi-Fi,High
-"Access point hanging by cable in 2nd floor corridor",Wi-Fi,High
-"Campus DNS failing to resolve college LMS website",Wi-Fi,High
-"Entire hostel wing lost internet after power cut",Wi-Fi,High
-"Server room network switch down cutting off all lab PCs",Wi-Fi,High
-"Exam portal unreachable on campus Wi-Fi during online quiz",Wi-Fi,High
-"Core router offline in Boys Hostel Block A",Wi-Fi,High
-"Wi-Fi authentication server returning 502 error for all students",Wi-Fi,High
-"Fiber link snapped near Main Gate cutting campus internet",Wi-Fi,High
-"No internet in Electronics Lab during viva evaluation",Wi-Fi,High
-"Campus Wi-Fi keeps disconnecting every five minutes in Hostel B",Wi-Fi,Medium
-"Library Wi-Fi speed is extremely slow for downloading PDFs",Wi-Fi,Medium
-"Cannot log in to college Wi-Fi portal with student ID",Wi-Fi,Medium
-"Wi-Fi signal dead zone in Hostel Block A ground floor",Wi-Fi,Medium
-"Ethernet port not working in CS seminar hall",Wi-Fi,Medium
-"Campus network blocks GitHub and package downloads",Wi-Fi,Medium
-"Wi-Fi router switched off in Girls Hostel study room",Wi-Fi,Medium
-"Student portal Wi-Fi password reset page throwing timeout",Wi-Fi,Medium
-"Cannot connect laptop to eduroam or campus wifi SSID",Wi-Fi,Medium
-"Lan cable damaged in BTech 3rd year lab",Wi-Fi,Medium
-"Router power adapter missing in Hostel C 1st floor",Wi-Fi,Medium
-"Frequent ping spikes on hostel Wi-Fi during online lectures",Wi-Fi,Medium
-"MAC address registration page failing to save laptop",Wi-Fi,Medium
-"Classroom smartboard cannot connect to campus Wi-Fi",Wi-Fi,Medium
-"Weak Wi-Fi reception in lecture hall 104",Wi-Fi,Low
-"Slow upload speed on campus Wi-Fi in project lab",Wi-Fi,Low
-"Packet loss and lag on hostel Wi-Fi during evening classes",Wi-Fi,Low
-"No Wi-Fi coverage near cafeteria seating area",Wi-Fi,Low
-"Wi-Fi login keeps asking for authentication repeatedly",Wi-Fi,Low
-"Slow Wi-Fi bandwidth in seminar room during webinar",Wi-Fi,Low
-"Guest Wi-Fi voucher expired early for workshop visitors",Wi-Fi,Low
-"Wi-Fi signal weak on Hostel B terrace",Wi-Fi,Low
-"Dorm room 318 gets only one bar of Wi-Fi signal",Wi-Fi,Low
-"Wi-Fi captive portal page loads slowly on mobile",Wi-Fi,Low
-"Garden bench area outside library has no Wi-Fi signal",Wi-Fi,Low
-"Hostel mess hall Wi-Fi drops occasionally",Wi-Fi,Low
-"Wifi speed throttled after midnight in Hostel C",Wi-Fi,Low
-"Sparking switchboard in Hostel Block B 2nd floor corridor",Electricity,High
-"Burning smell coming from main electrical panel near Lab 1",Electricity,High
-"Exposed live wires hanging near staircase in Academic Block",Electricity,High
-"Complete power outage in Girls Hostel since 2 AM",Electricity,High
-"Short circuit tripped MCB repeatedly in room 215",Electricity,High
-"Backup generator failed to start during power cut in exam hall",Electricity,High
-"Street light outside Boys Hostel gate is not working at night",Electricity,High
-"Water cooler plug point sparking when switched on",Electricity,High
-"Voltage fluctuation damaging laptop chargers in Hostel D",Electricity,High
-"Emergency exit light dead in Block B basement",Electricity,High
-"Lift stopped working due to power fault in Academic Block",Electricity,High
-"Extension board burnt in Electronics Lab",Electricity,High
-"Electric shock felt on metal railing near power box",Electricity,High
-"Transformer fuse blew behind Engineering Block",Electricity,High
-"Two ceiling fans not working in Lecture Hall 3",Electricity,Medium
-"AC unit in Seminar Hall blowing warm air only",Electricity,Medium
-"Projector power outlet loose in Room 109",Electricity,Medium
-"Switchboard cover missing in Classroom 105",Electricity,Medium
-"Classroom smartboard power cable cut",Electricity,Medium
-"Lab UPS battery beeping continuously without backup",Electricity,Medium
-"Hallway timer switch stuck leaving lights off at dusk",Electricity,Medium
-"Hostel corridor inverter not switching on during outage",Electricity,Medium
-"3-phase power socket dead in Mechanical Workshop",Electricity,Medium
-"Classroom 305 fan regulator broken running at full speed only",Electricity,Medium
-"Air conditioner dripping and tripping breaker in Computer Lab 1",Electricity,Medium
-"Canteen refrigerator power socket loose and overheating",Electricity,Medium
-"Gym treadmill power outlet not supplying current",Electricity,Medium
-"Tube light flickering in Classroom 202",Electricity,Low
-"Socket near study desk in room 304 is not giving power",Electricity,Low
-"Corridor light fused on 4th floor of Hostel A",Electricity,Low
-"Charging socket broken in Library reading room",Electricity,Low
-"Exhaust fan in hostel washroom stopped spinning",Electricity,Low
-"Desk lamp bulb fused in Hostel C room 201",Electricity,Low
-"Washroom bulb not working on 2nd floor",Electricity,Low
-"Balcony light switch stiff in Hostel B room 110",Electricity,Low
-"Indicator LED on room 208 switchboard not glowing",Electricity,Low
-"Night lamp holder cracked in Hostel D room 302",Electricity,Low
-"Notice board spotlight fused near reception",Electricity,Low
-"Parking shed tubelight dim and needs replacement",Electricity,Low
-"AC remote sensor not responding in Auditorium",Electricity,Low
-"Water leakage in hostel room 208 bathroom pipe",Water,High
-"No drinking water in Hostel Block A water cooler since yesterday",Water,High
-"Main water pipe burst near canteen flooding walkway",Water,High
-"Muddy dirty water coming from hostel taps this morning",Water,High
-"No water supply in Girls Hostel washrooms",Water,High
-"Drainage clogged in Hostel C bathroom causing water logging",Water,High
-"RO water cooler leaking onto corridor floor creating slip hazard",Water,High
-"Water tank lid missing on Hostel C terrace",Water,High
-"Zero water supply in mess kitchen area",Water,High
-"Hot water pipe leaking boiling water in Hostel A bathroom",Water,High
-"Sewage water backing up into ground floor washroom",Water,High
-"Contaminated foul smelling water from Block D drinking fountain",Water,High
-"Main pump motor failed leaving Boys Hostel without water",Water,High
-"Tap leaking continuously in 3rd floor washroom",Water,Medium
-"Water purifier filter needs replacement in Academic Block",Water,Medium
-"Overhead tank overflowing on Hostel B roof",Water,Medium
-"Flush tank not filling in 1st floor men washroom",Water,Medium
-"Warm water geyser not working in winter in Hostel A",Water,Medium
-"Water pressure very low on 4th floor of Hostel D",Water,Medium
-"Rainwater pooling near main academic entrance",Water,Medium
-"Urinal sensor tap stuck open wasting water",Water,Medium
-"Water cooler taste smells metallic in Block B",Water,Medium
-"Bathroom floor trap choked in Hostel B room 206",Water,Medium
-"Lab sink drain pipe leaking onto floor in Biology Lab",Water,Medium
-"Water cooler cooling compressor not working in Block C",Water,Medium
-"Jet spray pipe leaking in 2nd floor washroom",Water,Medium
-"Drinking water dispenser cold tap broken near library",Water,Low
-"Broken tap handle in Ground Floor washroom",Water,Low
-"Washbasin pipe dripping in Chemistry Lab",Water,Low
-"Bathroom shower head broken in Hostel room 114",Water,Low
-"Slow drainage in hostel balcony drain",Water,Low
-"Pipe joint dripping behind Boys Hostel laundry",Water,Low
-"Garden sprinkler pipe leaking near basketball court",Water,Low
-"Soap dish and tap aerator missing in washroom 102",Water,Low
-"Sink stopper stuck in Hostel C common washroom",Water,Low
-"Cooler drain tray overflowing slightly near workshop",Water,Low
-"Washroom faucet loose in Faculty Annex",Water,Low
-"Low water flow in ground floor tap near sports room",Water,Low
-"Outside handwash tap handle stiff",Water,Low
-"Tap washer worn out causing mild drip in Hostel D",Water,Low
-"Library AC not working making reading hall suffocating",Library,High
-"Digital library IEEE portal login not working",Library,High
-"Water leakage near library magazine rack damaging books",Library,High
-"Short circuit smell near library server rack",Library,High
-"Fire alarm panel beeping inside library basement archive",Library,High
-"Broken glass door at library main entrance",Library,High
-"Library Wi-Fi and all OPAC terminals completely down",Library,High
-"Ceiling tile sagging above library computer section",Library,High
-"Emergency exit locked inside 2nd floor reading hall",Library,High
-"Power failure in library evening shift leaving hall dark",Library,High
-"Required Data Structures textbooks missing from library shelf",Library,Medium
-"Library computer terminal 4 showing blue screen error",Library,Medium
-"Barcode scanner at library issue counter is broken",Library,Medium
-"Book return fine wrongly charged on my library account",Library,Medium
-"Library quiet zone has loud construction noise outside",Library,Medium
-"New semester syllabus textbooks not yet stocked in library",Library,Medium
-"Student ID card not scanning at library entry gate",Library,Medium
-"Library OPAC search kiosk frozen and unresponsive",Library,Medium
-"Reading hall fans making loud rattling sound",Library,Medium
-"Library seating overcrowded during exam week",Library,Medium
-"E-journal proxy access failing from off-campus",Library,Medium
-"Book drop box jammed at library entrance",Library,Medium
-"Reference section locker keys missing",Library,Medium
-"Study carrel desk dividers loose in silent zone",Library,Medium
-"Old torn pages in Operating Systems reference book",Library,Low
-"Several chairs in reading room have broken armrests",Library,Low
-"Library printer out of toner for last three days",Library,Low
-"Lighting too dim in back row of library study hall",Library,Low
-"Previous year question papers folder missing from reference desk",Library,Low
-"Dusty bookshelves on 2nd floor archive section",Library,Low
-"Power socket under library study table not working",Library,Low
-"Library closing announcement speaker broken",Library,Low
-"Waitlisted book return notification not received",Library,Low
-"Missing volume 2 of Machine Learning reference set",Library,Low
-"Magazine rack labels peeled off in periodical corner",Library,Low
-"Newspaper stand missing today's English daily",Library,Low
-"Chair wheel broken at computer station 9",Library,Low
-"Library feedback register pen missing",Library,Low
-"Book trolley squeaking loudly in silent hall",Library,Low
-"Bookmark slips out of stock at issue desk",Library,Low
-"Washrooms on 2nd floor of Academic Block have not been cleaned",Cleanliness,High
-"Garbage bin overflowing outside Boys Hostel entrance",Cleanliness,High
-"Dead rat smell near back staircase of Block C",Cleanliness,High
-"Mosquito breeding in stagnant water behind Hostel D",Cleanliness,High
-"Hostel common bathroom floor slippery and dirty",Cleanliness,High
-"Overflowing sanitary bin in Girls Hostel washroom",Cleanliness,High
-"Food waste rotting behind mess kitchen area",Cleanliness,High
-"Bad odor coming from clogged washroom drain in Block D",Cleanliness,High
-"Broken glass pieces lying near basketball court",Cleanliness,High
-"Vomiting mess uncleaned near Boys Hostel staircase",Cleanliness,High
-"Stray animal waste inside ground floor academic corridor",Cleanliness,High
-"Blocked toilet overflowing in 1st floor washroom",Cleanliness,High
-"Rotting garbage pile attracting flies near canteen back door",Cleanliness,High
-"Chemical spill residue not cleaned in Chemistry Lab floor",Cleanliness,High
-"Canteen tables sticky and food waste left uncleaned",Cleanliness,Medium
-"Dirty mop water left in hallway near Room 108",Cleanliness,Medium
-"Pigeon droppings on 3rd floor balcony corridor",Cleanliness,Medium
-"Blocked dustbin chute in Hostel Block B",Cleanliness,Medium
-"Unclean drinking water fountain tray in Library",Cleanliness,Medium
-"Stains on auditorium carpet before annual event",Cleanliness,Medium
-"Washbasin clogged with debris in Ground Floor toilet",Cleanliness,Medium
-"Mess dining hall floor greasy after lunch hour",Cleanliness,Medium
-"Overflowing paper bin outside Computer Lab 3",Cleanliness,Medium
-"Fungus growth on damp washroom wall in Hostel A",Cleanliness,Medium
-"Water cooler outer tray slimy and unwashed in Block A",Cleanliness,Medium
-"Trash bags torn open by dogs near Hostel C gate",Cleanliness,Medium
-"Uncleaned food trays stacked in canteen corner",Cleanliness,Medium
-"Corridor floor muddy and unswept in Ground Floor Block A",Cleanliness,Low
-"Dustbins missing in Lecture Hall 201 and 202",Cleanliness,Low
-"Chalk dust and trash piled up under classroom benches",Cleanliness,Low
-"Spider webs and dust on ceiling corners of Seminar Hall",Cleanliness,Low
-"Paper cups and wrappers littered across campus lawn",Cleanliness,Low
-"Classroom whiteboard stained and eraser missing",Cleanliness,Low
-"Lab benches dusty after weekend maintenance",Cleanliness,Low
-"Plastic waste dumped beside parking shed",Cleanliness,Low
-"Dry leaves piled up near main auditorium steps",Cleanliness,Low
-"Cobwebs around exhaust fan in Hostel B corridor",Cleanliness,Low
-"Dusty window blinds in Lecture Hall 204",Cleanliness,Low
-"Chalk powder spilled on podium in Room 106",Cleanliness,Low
-"Old event posters peeling off notice wall",Cleanliness,Low
+text,department,priority,source
+Wi-Fi is not working in Block D at all since morning,IT Department,High,curated
+Zero internet connectivity in Computer Lab 2 during practical exam,IT Department,High,curated
+Router in 3rd floor academic wing has red blinking light,IT Department,High,curated
+Internet outage across entire Engineering Block,IT Department,High,curated
+Access point hanging by cable in 2nd floor corridor,IT Department,High,curated
+Campus DNS failing to resolve college LMS website,IT Department,High,curated
+Server room network switch down cutting off all lab PCs,IT Department,High,curated
+Exam portal unreachable on campus Wi-Fi during online quiz,IT Department,High,curated
+Wi-Fi authentication server returning 502 error for all students,IT Department,High,curated
+Fiber link snapped near Main Gate cutting campus internet,IT Department,High,curated
+Campus Wi-Fi keeps disconnecting every five minutes in Hostel B,IT Department,Medium,curated
+Library Wi-Fi speed is extremely slow for downloading PDFs,IT Department,Medium,curated
+Cannot log in to college Wi-Fi portal with student ID,IT Department,Medium,curated
+Ethernet port not working in CS seminar hall,IT Department,Medium,curated
+Student ERP portal login failing with timeout error,IT Department,Medium,curated
+Cannot connect laptop to eduroam or campus wifi SSID,IT Department,Medium,curated
+Lan cable damaged in BTech 3rd year computer lab,IT Department,Medium,curated
+Projector HDMI and smartboard software frozen in Room 204,IT Department,Medium,curated
+Campus network blocks GitHub and npm package downloads,IT Department,Medium,curated
+Classroom smartboard cannot connect to campus Wi-Fi,IT Department,Medium,curated
+Weak Wi-Fi reception in lecture hall 104,IT Department,Low,curated
+Slow upload speed on campus Wi-Fi in project lab,IT Department,Low,curated
+Packet loss and lag on hostel Wi-Fi during evening,IT Department,Low,curated
+No Wi-Fi coverage near cafeteria seating area,IT Department,Low,curated
+Garden bench area outside library has weak Wi-Fi signal,IT Department,Low,curated
+Hostel mess hall Wi-Fi drops occasionally,IT Department,Low,curated
+Wify not wrking in computer lab since 9am,IT Department,High,synthetic
+Intenet dead in hostel b wing please fix urgent,IT Department,High,synthetic
+Biometric attendance scanner offline at CS dept office,IT Department,Medium,synthetic
+Printer server not responding in faculty staff room,IT Department,Medium,synthetic
+College email password reset link giving server error,IT Department,Medium,synthetic
+Wi-Fi captive portal loads slowly on mobile phone,IT Department,Low,synthetic
+Computer terminal 8 keyboard missing keys in coding lab,IT Department,Low,synthetic
+Lab projector screen resolution blurry on HDMI input,IT Department,Low,synthetic
+Network switch rack fan noisy in 2nd floor server closet,IT Department,Low,synthetic
+Sparking switchboard in Hostel Block B 2nd floor corridor,Electrical Department,High,curated
+Burning smell coming from main electrical panel near Lab 1,Electrical Department,High,curated
+Exposed live wires hanging near staircase in Academic Block,Electrical Department,High,curated
+Complete power outage in Girls Hostel since 2 AM,Electrical Department,High,curated
+Short circuit tripped MCB repeatedly in room 215,Electrical Department,High,curated
+Backup power breaker failed during exam in Hall 1,Electrical Department,High,curated
+Street light outside Boys Hostel gate dead at night,Electrical Department,High,curated
+Water cooler plug point sparking when switched on,Electrical Department,High,curated
+Voltage fluctuation damaging laptop chargers in Hostel D,Electrical Department,High,curated
+Emergency exit light dead in Block B basement,Electrical Department,High,curated
+Extension board burnt in Electronics Lab,Electrical Department,High,curated
+Electric shock felt on metal railing near power box,Electrical Department,High,curated
+Transformer fuse blew behind Engineering Block,Electrical Department,High,curated
+Two ceiling fans not working in Lecture Hall 3,Electrical Department,Medium,curated
+Projector power outlet loose in Room 109,Electrical Department,Medium,curated
+Switchboard cover missing in Classroom 105,Electrical Department,Medium,curated
+Lab UPS battery beeping continuously without backup,Electrical Department,Medium,curated
+Hallway timer switch stuck leaving lights off at dusk,Electrical Department,Medium,curated
+Three phase power socket dead in Electrical Lab,Electrical Department,Medium,curated
+Classroom 305 fan regulator broken running full speed,Electrical Department,Medium,curated
+Tube light flickering in Classroom 202,Electrical Department,Low,curated
+Socket near study desk in room 304 not giving power,Electrical Department,Low,curated
+Corridor light fused on 4th floor of Hostel A,Electrical Department,Low,curated
+Charging socket broken in Library reading room,Electrical Department,Low,curated
+Desk lamp bulb fused in Hostel C room 201,Electrical Department,Low,curated
+Washroom bulb not working on 2nd floor,Electrical Department,Low,curated
+Indicator LED on room 208 switchboard not glowing,Electrical Department,Low,curated
+Electrcity gone in girls hostle block since night,Electrical Department,High,synthetic
+Live electric wire sparkng near main gate transformer,Electrical Department,High,synthetic
+MCB panel overheating and buzzing in Academic Block C,Electrical Department,High,synthetic
+Inverter backup not turning on during outage in Hostel A,Electrical Department,Medium,synthetic
+Classroom 206 tube light ballast humming loudly,Electrical Department,Medium,synthetic
+Notice board spotlight fused near reception,Electrical Department,Low,synthetic
+Parking shed tubelight dim and needs replacement,Electrical Department,Low,synthetic
+Balcony light switch stiff in Hostel B room 110,Electrical Department,Low,synthetic
+Main water pipe burst near canteen flooding walkway,Civil Department,High,curated
+Roof leaking heavily inside Academic Block 3rd floor during rain,Civil Department,High,curated
+Sewage water backing up into ground floor washroom,Civil Department,High,curated
+Drainage clogged in Hostel C bathroom causing water logging,Civil Department,High,curated
+No water supply in Girls Hostel washrooms since morning,Civil Department,High,curated
+Deep crack appeared along wall pillar in Block B staircase,Civil Department,High,curated
+Ceiling plaster chunk fell down in Lecture Hall 108,Civil Department,High,curated
+Water leakage in hostel room 208 bathroom pipe,Civil Department,High,curated
+No drinking water in Hostel Block A cooler pipe,Civil Department,High,curated
+Overhead water tank overflowing continuously on Hostel B roof,Civil Department,Medium,curated
+Tap leaking continuously in 3rd floor washroom,Civil Department,Medium,curated
+Flush tank not filling in 1st floor men washroom,Civil Department,Medium,curated
+Bathroom floor trap choked in Hostel B room 206,Civil Department,Medium,curated
+Corridor floor tiles cracked and uneven near staircase,Civil Department,Medium,curated
+Rainwater pooling outside main academic entrance steps,Civil Department,Medium,curated
+Lab sink drain pipe leaking onto floor in Biology Lab,Civil Department,Medium,curated
+Plaster peeling off wall in Classroom 209,Civil Department,Medium,curated
+Jet spray pipe leaking in 2nd floor washroom,Civil Department,Medium,curated
+Water pressure very low on 4th floor taps,Civil Department,Low,curated
+Broken tap handle in Ground Floor washroom,Civil Department,Low,curated
+Washbasin pipe dripping slowly in Chemistry Lab,Civil Department,Low,curated
+Pipe joint dripping behind Boys Hostel laundry,Civil Department,Low,curated
+Slow drainage in hostel balcony drain,Civil Department,Low,curated
+Garden sprinkler pipe leaking near basketball court,Civil Department,Low,curated
+Loose paving stone on walkway beside Library,Civil Department,Low,curated
+Plumbng pipe leaked and flooded room 105 bathroom,Civil Department,High,synthetic
+Wall seepage dampness growing near Library basement wall,Civil Department,Medium,synthetic
+Window sill concrete chipped outside Classroom 304,Civil Department,Low,synthetic
+Pothole in concrete ramp near Main Auditorium entrance,Civil Department,Medium,synthetic
+Washroom faucet loose in Faculty Annex,Civil Department,Low,synthetic
+Drainage grate rusted and bent near mess kitchen,Civil Department,Medium,synthetic
+Sink stopper stuck in Hostel C common washroom,Civil Department,Low,synthetic
+Main road curb broken near North Academic Block,Civil Department,Low,synthetic
+Staircase nosing strip detached on 2nd floor Block A,Civil Department,High,synthetic
+Urinal sensor pipe dripping in Academic Block 1,Civil Department,Low,synthetic
+Elevator stopped working with students stuck inside Block A,Mechanical Department,High,curated
+Diesel generator leaking fuel and failing to start,Mechanical Department,High,curated
+Lathe machine guard broken in Mechanical Workshop,Mechanical Department,High,curated
+Boiler pressure valve hissing loudly in Hostel A,Mechanical Department,High,curated
+Main water pump motor burnt out in pump house,Mechanical Department,High,curated
+Lift door sensor malfunctioning and closing too fast,Mechanical Department,High,curated
+Compressor overheating in Refrigeration Lab,Mechanical Department,High,curated
+Lathe chuck motor jammed in Mechanical Workshop,Mechanical Department,Medium,curated
+Hydraulic press pressure dropping in Machine Lab,Mechanical Department,Medium,curated
+Exhaust blower stopped spinning in Chemistry fume hood,Mechanical Department,Medium,curated
+Water cooler cooling compressor not working in Block C,Mechanical Department,Medium,curated
+Library central HVAC making loud metallic rattling,Mechanical Department,Medium,curated
+Motorized gate roller jammed at workshop entrance,Mechanical Department,Medium,curated
+CNC machine coolant pump pressure low in workshop,Mechanical Department,Medium,curated
+Gym treadmill belt slipping during workout,Mechanical Department,Medium,curated
+Hydraulic door closer leaking oil in Auditorium,Mechanical Department,Medium,curated
+Ceiling fan bearing making loud grinding noise in Hall 4,Mechanical Department,Medium,curated
+Water pump starter switch sticking in Hostel C,Mechanical Department,Medium,curated
+Exhaust fan blades dusty and vibrating in Mess kitchen,Mechanical Department,Low,curated
+Workshop pulley belt loose on drilling machine,Mechanical Department,Low,curated
+Air vent louver bent in Computer Lab 3,Mechanical Department,Low,curated
+Solar water heater valve dripping slightly on roof,Mechanical Department,Low,curated
+Pedestal fan oscillation knob broken in Guard room,Mechanical Department,Low,curated
+Workshop bench vice handle stiff and needs oiling,Mechanical Department,Low,curated
+Elavator lift jerked and halted on 3rd floor Block B,Mechanical Department,High,synthetic
+Lift emergency alarm button unresponsive in Block A,Mechanical Department,High,synthetic
+HVAC duct rattling loudly above Seminar Hall 2,Mechanical Department,Medium,synthetic
+Geyser heating element not warming water in Hostel B,Mechanical Department,Medium,synthetic
+Air curtain above canteen door not blowing air,Mechanical Department,Low,synthetic
+Compressor belt worn out in Mechanical Thermal Lab,Mechanical Department,Medium,synthetic
+Cooler fan blade cracked in Boys Hostel common room,Mechanical Department,Low,synthetic
+Lift floor indicator display dim in Academic Block,Mechanical Department,Low,synthetic
+Pneumatic rig air valve leaking in Fluid Lab,Mechanical Department,Medium,synthetic
+Exhaust unit vibration noisy in basement parking,Mechanical Department,Low,synthetic
+Generator battery weak failing auto-start test,Mechanical Department,Medium,synthetic
+Main hostel gate lock is broken and anyone can enter at night,Hostel Department,High,curated
+Room door latch jammed from inside in Hostel C room 401,Hostel Department,High,curated
+Balcony railing is loose on 3rd floor of Hostel Block B,Hostel Department,High,curated
+Bunk bed ladder broken in Hostel Block D room 102,Hostel Department,High,curated
+Window glass shattered in Boys Hostel 2nd floor after storm,Hostel Department,High,curated
+Hostel room ceiling fan wobbling dangerously in Block B,Hostel Department,High,curated
+Emergency exit door blocked by broken furniture in Hostel D,Hostel Department,High,curated
+Stray dogs entering ground floor corridor of Hostel A,Hostel Department,High,curated
+Almirah lock is not working in Hostel Block A room 310,Hostel Department,Medium,curated
+Broken mosquito mesh on hostel room 118 window,Hostel Department,Medium,curated
+Hostel mess dining bench leg is broken,Hostel Department,Medium,curated
+Hostel room key duplicate request not processed for a week,Hostel Department,Medium,curated
+Hostel laundry area shelf collapsed,Hostel Department,Medium,curated
+Sliding window track stuck in Hostel D room 212,Hostel Department,Medium,curated
+Hostel warden intercom phone not connecting to gate,Hostel Department,Medium,curated
+Hostel room allotment mismatch for newly joined student,Hostel Department,Medium,curated
+Mess food serving counter warmer not working,Hostel Department,Medium,curated
+Cupboard door hinge broken in room 112 hostel B,Hostel Department,Low,curated
+Study table in hostel room 308 is wobbly and needs repair,Hostel Department,Low,curated
+Mattress in hostel room 105 is torn and uncomfortable,Hostel Department,Low,curated
+Bed frame squeaking loudly in Girls Hostel room 219,Hostel Department,Low,curated
+Curtain rod came off in hostel room 225,Hostel Department,Low,curated
+Hostel common room TV remote and chairs damaged,Hostel Department,Low,curated
+Door stopper missing in hostel room 414,Hostel Department,Low,curated
+Broken mirror in Girls Hostel washroom area,Hostel Department,Low,curated
+Towel hanger loose in Hostel B room 309,Hostel Department,Low,curated
+Hostle room 214 door bolt jammed trapping roommate,Hostel Department,High,synthetic
+Hostel C night security guard absent from main desk,Hostel Department,High,synthetic
+Girls Hostel biometric entry turnstile not unlocking,Hostel Department,High,synthetic
+Hostel mess water cooler tray missing,Hostel Department,Low,synthetic
+Pillow cover and bedsheet exchange pending in Hostel D,Hostel Department,Low,synthetic
+Dormitory study chair armrest detached in Hostel A,Hostel Department,Low,synthetic
+Hostel washing machine spin cycle failing,Hostel Department,Medium,synthetic
+Hostel visitor register kiosk offline at reception,Hostel Department,Low,synthetic
+Room 302 hostel notice board glass cracked,Hostel Department,Low,synthetic
+Library OPAC search kiosk frozen near main counter,Library Department,High,curated
+Broken glass door at library main entrance,Library Department,High,curated
+Emergency exit locked inside 2nd floor library reading hall,Library Department,High,curated
+Water dripping near library magazine rack damaging books,Library Department,High,curated
+Digital library IEEE portal login completely down,Library Department,High,curated
+Required Data Structures textbooks missing from library shelf,Library Department,Medium,curated
+Library computer terminal 4 showing blue screen error,Library Department,Medium,curated
+Barcode scanner at library issue counter is broken,Library Department,Medium,curated
+Book return fine wrongly charged on my library account,Library Department,Medium,curated
+Library quiet zone has loud construction noise outside,Library Department,Medium,curated
+New semester syllabus textbooks not yet stocked in library,Library Department,Medium,curated
+Student ID card not scanning at library entry gate,Library Department,Medium,curated
+Library OPAC search kiosk frozen and unresponsive,Library Department,Medium,curated
+E-journal proxy access failing from off-campus,Library Department,Medium,curated
+Book drop box jammed at library entrance,Library Department,Medium,curated
+Reference section locker keys missing in library,Library Department,Medium,curated
+Old torn pages in Operating Systems reference book,Library Department,Low,curated
+Several chairs in reading room have broken armrests,Library Department,Low,curated
+Library printer out of toner for last three days,Library Department,Low,curated
+Previous year question papers folder missing from reference desk,Library Department,Low,curated
+Missing volume 2 of Machine Learning reference set,Library Department,Low,curated
+Magazine rack labels peeled off in periodical corner,Library Department,Low,curated
+Newspaper stand missing today English daily,Library Department,Low,curated
+Library feedback register pen missing,Library Department,Low,curated
+Book trolley squeaking loudly in silent reading hall,Library Department,Low,curated
+Libary reading hall ceiling tile sagging dangerously,Library Department,High,synthetic
+Short circuit smell near library archive server rack,Library Department,High,synthetic
+Library book issue RFID gate alarm ringing falsely,Library Department,Medium,synthetic
+Quiet study carrel divider loose in library 2nd floor,Library Department,Low,synthetic
+Bookmark slips out of stock at library desk,Library Department,Low,synthetic
+Library membership card renewal pending for two weeks,Library Department,Medium,synthetic
+Reference catalog index tablet frozen at entrance,Library Department,Medium,synthetic
+Library drinking water cup dispenser empty,Library Department,Low,synthetic
+Photocopy machine jammed in library print room,Library Department,Medium,synthetic
+Lost book clearance receipt not updated on portal,Library Department,Medium,synthetic
+College bus brakes making loud grinding noise on Route 2,Transport Department,High,curated
+Shuttle bus tire punctured leaving students stranded at gate,Transport Department,High,curated
+Bus driver speeding dangerously near hostel turning,Transport Department,High,curated
+Emergency exit door jammed on College Bus number 7,Transport Department,High,curated
+Headlights not working on evening shuttle bus,Transport Department,High,curated
+Oil leak puddle under Campus Bus 4 in parking bay,Transport Department,High,curated
+Morning bus Route 5 arrived forty minutes late,Transport Department,Medium,curated
+Bus pass barcode scanner failing at entry gate,Transport Department,Medium,curated
+Two seat belts broken in College Van 3,Transport Department,Medium,curated
+Bus AC vents leaking condensation onto seats,Transport Department,Medium,curated
+Two wheeler parking barrier arm stuck closed,Transport Department,Medium,curated
+Student shuttle schedule board not updated for exam week,Transport Department,Medium,curated
+Bus stop shelter roof sheet loose near Main Gate,Transport Department,Medium,curated
+Parking shed CCTV camera tilted away from bike rack,Transport Department,Medium,curated
+No lighting in student cycle parking area at evening,Transport Department,Medium,curated
+Transport portal bus route map not showing Stop 4,Transport Department,Medium,curated
+Bus seat cover torn in Row 6 of Bus 2,Transport Department,Low,curated
+Handrail rubber grip missing inside shuttle,Transport Department,Low,curated
+Parking slot line paint faded near Hostel C,Transport Department,Low,curated
+Bicycle stand rack bent near Sports Complex,Transport Department,Low,curated
+Bus window latch stiff in College Bus 5,Transport Department,Low,curated
+Direction signpost faded at Campus Transport Gate,Transport Department,Low,curated
+Parking token booth bell button not working,Transport Department,Low,curated
+Shuttle route pamphlet unavailable at transport desk,Transport Department,Low,curated
+Bus windshield wiper blade worn out during rain,Transport Department,High,synthetic
+Student shuttle overcrowded beyond capacity on Route 1,Transport Department,High,synthetic
+Vehcle parking gate RFID reader not scanning sticker,Transport Department,Medium,synthetic
+College bus horn stuck and ringing continuously,Transport Department,Medium,synthetic
+Side mirror cracked on Campus Shuttle 6,Transport Department,Medium,synthetic
+Parking shelter bench loose near gate 2,Transport Department,Low,synthetic
+Bus number plate faded and unreadable on Bus 9,Transport Department,Low,synthetic
+Speed breaker paint worn off near Academic crossing,Transport Department,Medium,synthetic
+Bus stop bench dirty and rusted at South Gate,Transport Department,Low,synthetic
+E-rickshaw campus shuttle battery dying mid route,Transport Department,High,synthetic
+Transport desk helpline phone not being answered,Transport Department,Medium,synthetic
+Main entrance glass door hinge snapped and door tilting,Maintenance Department,High,curated
+Lab stool leg snapped causing student fall in Chem Lab,Maintenance Department,High,curated
+Classroom ceiling projector mount loose and shaking,Maintenance Department,High,curated
+Auditorium stage wooden step broken creating trip hazard,Maintenance Department,High,curated
+Corridor safety barrier bar detached on 3rd floor,Maintenance Department,High,curated
+Classroom bench bolts missing in Lecture Hall 102,Maintenance Department,Medium,curated
+Door lock cylinder jammed in Faculty Office 205,Maintenance Department,Medium,curated
+Notice board glass frame cracked in Block C lobby,Maintenance Department,Medium,curated
+Podium microphone stand broken in Seminar Hall,Maintenance Department,Medium,curated
+Whiteboard mounting bracket loose on Classroom 108 wall,Maintenance Department,Medium,curated
+Window latch broken letting rain inside Room 303,Maintenance Department,Medium,curated
+Lab cabinet door handle snapped off in Physics Lab,Maintenance Department,Medium,curated
+Auditorium seat cushion springs poking through fabric,Maintenance Department,Medium,curated
+Sliding partition track jammed between Hall A and B,Maintenance Department,Medium,curated
+Reception desk drawer stuck and refusing to open,Maintenance Department,Low,curated
+Classroom chair squeaking loudly in Room 211,Maintenance Department,Low,curated
+Nameplate sign detached outside Dean office,Maintenance Department,Low,curated
+Door stopper rubber missing in Seminar Room 2,Maintenance Department,Low,curated
+Curtain pulley cord tangled in Auditorium,Maintenance Department,Low,curated
+Bench surface splintered slightly in Room 107,Maintenance Department,Low,curated
+Chalkboard tray bent in Lecture Hall 4,Maintenance Department,Low,curated
+Coat hook loose on staff room door,Maintenance Department,Low,curated
+Lockers padlock hasp bent near Gym changing room,Maintenance Department,Low,curated
+Maintanance needed for broken classroom door closer,Maintenance Department,Medium,synthetic
+Broken bench plank with sharp nail sticking out in Hall 5,Maintenance Department,High,synthetic
+Lab workbench surface wobbling in Electronics Lab,Maintenance Department,Medium,synthetic
+Wooden podium corner chipped in Room 202,Maintenance Department,Low,synthetic
+Classroom window blinds cord snapped,Maintenance Department,Low,synthetic
+Seminar hall folding chair hinge pinched and stuck,Maintenance Department,Medium,synthetic
+Whiteboard eraser tray fallen off in Room 310,Maintenance Department,Low,synthetic
+Main block wooden door swollen and scraping floor,Maintenance Department,Medium,synthetic
+Bench screw loose in exam hall row 4,Maintenance Department,Low,synthetic
+Steel almirah shelf collapsed in Department store room,Maintenance Department,High,synthetic
+Broken floor tile in classroom creating tripping risk,Maintenance Department,Medium,curated
+A tile is broken in class near front podium,Maintenance Department,Medium,curated
+Loose ceiling tile hanging above classroom benches,Maintenance Department,High,curated
+Cracked ceramic tile in Lecture Hall 204 floor,Maintenance Department,Low,curated
+Broken glass pane on classroom window frame,Maintenance Department,Medium,curated
+Broken desk leg and loose tile in Room 105 class,Maintenance Department,Medium,synthetic
+AC not working in classroom 302,Maintenance Department,Medium,curated
+Air conditioner not cooling in Seminar Hall,Maintenance Department,Medium,curated
+AC unit blowing warm air only in Lab 1,Maintenance Department,Medium,curated
+AC dripping water onto desks in Lecture Hall,Maintenance Department,Medium,curated
+AC remote sensor not responding in Auditorium,Maintenance Department,Low,curated
+Server room AC stopped working and room heating up,Maintenance Department,High,synthetic
+Broken glass pieces lying near basketball court,Sanitation & Cleanliness,High,curated
+Dead rat foul smell near back staircase of Block C,Sanitation & Cleanliness,High,curated
+Washrooms on 2nd floor of Academic Block uncleaned and foul,Sanitation & Cleanliness,High,curated
+Garbage bin overflowing outside Boys Hostel entrance,Sanitation & Cleanliness,High,curated
+Mosquito breeding in stagnant water behind Hostel D,Sanitation & Cleanliness,High,curated
+Overflowing sanitary bin in Girls Hostel washroom,Sanitation & Cleanliness,High,curated
+Food waste rotting behind mess kitchen area,Sanitation & Cleanliness,High,curated
+Vomiting mess uncleaned near Boys Hostel staircase,Sanitation & Cleanliness,High,curated
+Chemical spill residue left uncleaned in Chemistry Lab,Sanitation & Cleanliness,High,curated
+Blocked toilet overflowing in 1st floor washroom,Sanitation & Cleanliness,High,curated
+Canteen tables sticky and food waste left uncleaned,Sanitation & Cleanliness,Medium,curated
+Dirty mop water left in hallway near Room 108,Sanitation & Cleanliness,Medium,curated
+Pigeon droppings on 3rd floor balcony corridor,Sanitation & Cleanliness,Medium,curated
+Blocked dustbin chute in Hostel Block B,Sanitation & Cleanliness,Medium,curated
+Unclean drinking water fountain tray in Library,Sanitation & Cleanliness,Medium,curated
+Mess dining hall floor greasy after lunch hour,Sanitation & Cleanliness,Medium,curated
+Overflowing paper bin outside Computer Lab 3,Sanitation & Cleanliness,Medium,curated
+Fungus growth on damp washroom wall in Hostel A,Sanitation & Cleanliness,Medium,curated
+Trash bags torn open by dogs near Hostel C gate,Sanitation & Cleanliness,Medium,curated
+Soap dispensers empty across Academic Block washrooms,Sanitation & Cleanliness,Medium,curated
+Corridor floor muddy and unswept in Ground Floor Block A,Sanitation & Cleanliness,Low,curated
+Dustbins missing in Lecture Hall 201 and 202,Sanitation & Cleanliness,Low,curated
+Chalk dust and trash piled up under classroom benches,Sanitation & Cleanliness,Low,curated
+Spider webs and dust on ceiling corners of Seminar Hall,Sanitation & Cleanliness,Low,curated
+Paper cups and wrappers littered across campus lawn,Sanitation & Cleanliness,Low,curated
+Classroom whiteboard stained and dirty in Room 109,Sanitation & Cleanliness,Low,curated
+Lab benches dusty after weekend work,Sanitation & Cleanliness,Low,curated
+Dry leaves piled up near main auditorium steps,Sanitation & Cleanliness,Low,curated
+Cobwebs around exhaust fan in Hostel B corridor,Sanitation & Cleanliness,Low,curated
+Old event posters peeling off notice wall,Sanitation & Cleanliness,Low,curated
+Washrom dirty and stinking near mechanical block,Sanitation & Cleanliness,High,synthetic
+Rotting canteen garbage attracting flies near Block A,Sanitation & Cleanliness,High,synthetic
+Dusty window ledges in Classroom 208,Sanitation & Cleanliness,Low,synthetic
+Plastic wrappers scattered near parking shed,Sanitation & Cleanliness,Low,synthetic
+Mop bucket dirty water left beside library entrance,Sanitation & Cleanliness,Medium,synthetic
+Student collapsed and unconscious near Academic Block 2,Medical Department,Critical,curated
+Severe chest pain and sweating in Mechanical Workshop,Medical Department,Critical,curated
+Heavy bleeding from deep glass cut on hand in Chemistry Lab,Medical Department,Critical,curated
+Student having severe breathing difficulty and asthma attack,Medical Department,Critical,curated
+Student fainted in morning assembly and not waking up,Medical Department,Critical,curated
+Suspected fracture after falling down Hostel B staircase,Medical Department,Critical,curated
+Student having epileptic seizure in Lecture Hall 3,Medical Department,Critical,curated
+Severe allergic reaction with throat swelling in canteen,Medical Department,Critical,curated
+Unconscious student found in Hostel A room 205,Medical Department,Critical,curated
+Profuse nosebleed and dizziness not stopping after 20 minutes,Medical Department,Critical,curated
+Head injury after bike accident near college main gate,Medical Department,Critical,curated
+Student choking and unable to breathe in mess hall,Medical Department,Critical,curated
+Electric shock burn injury requiring immediate ambulance,Medical Department,Critical,curated
+Continuous vomiting blood in Hostel C washroom,Medical Department,Critical,curated
+Severe burn from boiling water spill in Hostel mess,Medical Department,Critical,curated
+Student collapsed during sports ground sprint not responding,Medical Department,Critical,curated
+Sudden loss of vision and severe vertigo in library,Medical Department,Critical,curated
+Deep laceration bleeding heavily on ankle near basketball court,Medical Department,Critical,curated
+Lab chemical splashed into student eyes intense burning,Medical Department,Critical,curated
+Worker fell from scaffolding unconscious near Block D,Medical Department,Critical,curated
+Unconsious student brething very weakly near hostel gate,Medical Department,Critical,synthetic
+Heavy bleading after fall on metal stairs urgent ambulance,Medical Department,Critical,synthetic
+Severe breathng trouble and blue lips in girls hostel,Medical Department,Critical,synthetic
+Student fainted and hit head on concrete floor,Medical Department,Critical,synthetic
+Acute chest tightness and collapse outside exam hall,Medical Department,Critical,synthetic
+Suspected snake bite near Hostel C back garden emergency,Medical Department,Critical,synthetic
+Multiple injuries after scooter collision inside campus,Medical Department,Critical,synthetic
+Severe anaphylactic shock after canteen meal,Medical Department,Critical,synthetic
+Broken collarbone fracture during football match,Medical Department,Critical,synthetic
+Heatstroke collapse with high body temp on parade ground,Medical Department,Critical,synthetic
+High fever 103F and shivering since last night in Hostel,Medical Department,High,curated
+Severe stomach pain and repeated vomiting in Girls Hostel,Medical Department,High,curated
+Ankle sprain with heavy swelling unable to walk,Medical Department,High,curated
+High fever with severe body ache during exam week,Medical Department,High,curated
+Deep finger cut needing stitches at college infirmary,Medical Department,High,curated
+Severe migraine with blurred vision in classroom,Medical Department,High,curated
+Acute food poisoning symptoms diarrhea and dehydration,Medical Department,High,curated
+Sharp lower back pain unable to stand up in Hostel A,Medical Department,High,curated
+High fever and persistent cough for three days,Medical Department,High,curated
+Burn blister on forearm from soldering iron in lab,Medical Department,High,curated
+Severe toothache with swollen cheek needing urgent care,Medical Department,High,curated
+Painful dog scratch needing immediate rabies vaccine,Medical Department,High,curated
+Dizziness and low blood pressure episode in library,Medical Department,High,curated
+Acute ear pain and fever in Hostel D room 109,Medical Department,High,curated
+Swollen wrist after badminton fall needs x-ray check,Medical Department,High,curated
+Sudden skin rash spreading rapidly with itching,Medical Department,High,curated
+Eye infection with severe redness and pus discharge,Medical Department,High,curated
+Persistent vertigo and nausea in Hostel B,Medical Department,High,curated
+High faver 104 degree and chills in hostel room 202,Medical Department,High,synthetic
+Severe pain in abdomen and nausea needs doctor urgently,Medical Department,High,synthetic
+Significant knee injury after slipping on wet stairs,Medical Department,High,synthetic
+Repeated vomiting and weakness unable to attend class,Medical Department,High,synthetic
+Deep cut on palm needs medical dressing urgently,Medical Department,High,synthetic
+High fever and throat pain unable to swallow water,Medical Department,High,synthetic
+Bad muscle tear in shoulder during gym session,Medical Department,High,synthetic
+Painful swollen toe from heavy object drop in workshop,Medical Department,High,synthetic
+Sudden wheezing and cough needing nebulizer support,Medical Department,High,synthetic
+Severe dehydration cramps after afternoon sports,Medical Department,High,synthetic
+Fever spike with severe headache in night hostel,Medical Department,High,synthetic
+Bad sprained wrist requiring crepe bandage and doctor,Medical Department,High,synthetic
+Moderate knee pain after morning jog needs checkup,Medical Department,Medium,curated
+Mild fever and sore throat since yesterday evening,Medical Department,Medium,curated
+Minor scrape on elbow needing antiseptic dressing,Medical Department,Medium,curated
+Moderate headache and eye strain needing doctor advice,Medical Department,Medium,curated
+Upset stomach and mild acidity after lunch,Medical Department,Medium,curated
+Minor ankle twist slight discomfort while walking,Medical Department,Medium,curated
+Cold cough and nasal congestion for two days,Medical Department,Medium,curated
+Small cut on finger needs sterile bandage at clinic,Medical Department,Medium,curated
+Mild allergic sneezing and watery eyes,Medical Department,Medium,curated
+Neck stiffness and shoulder ache needing ointment,Medical Department,Medium,curated
+Minor bruise on shin from classroom bench,Medical Department,Medium,curated
+Mild ear blockage after swimming session,Medical Department,Medium,curated
+Dry cough disrupting study needs cough syrup,Medical Department,Medium,curated
+Minor insect bite swelling on forearm,Medical Department,Medium,curated
+Moderate backache from hostel mattress,Medical Department,Medium,curated
+Mild skin irritation on wrist needs cream,Medical Department,Medium,curated
+Slight dizziness from skipping breakfast needs ORS,Medical Department,Medium,curated
+Minor blister on heel from new shoes,Medical Department,Medium,curated
+Mild fever 100F wants doctor consultation today,Medical Department,Medium,synthetic
+Moderate wrist pain after cricket practice,Medical Department,Medium,synthetic
+Minor burn on finger tip from hot kettle,Medical Department,Medium,synthetic
+Mild throat irritation needs warm gargle and tablets,Medical Department,Medium,synthetic
+Slight joint pain in knee needs medical consultation,Medical Department,Medium,synthetic
+Small abrasion on knee needs fresh dressing,Medical Department,Medium,synthetic
+Mild stomach cramp needs medical checkup,Medical Department,Medium,synthetic
+Persistent mild headache since morning lecture,Medical Department,Medium,synthetic
+Minor finger pinch bruise in workshop,Medical Department,Medium,synthetic
+Slight sunburn rash after outdoor event,Medical Department,Medium,synthetic
+Mild seasonal cold needing paracetamol and rest,Medical Department,Medium,synthetic
+Minor skin rash on arm needs doctor opinion,Medical Department,Medium,synthetic
+Requesting routine medical fitness certificate for sports,Medical Department,Low,curated
+Need general health checkup and blood pressure check,Medical Department,Low,curated
+Asking infirmary doctor consultation timings for tomorrow,Medical Department,Low,curated
+Refill request for basic paracetamol and ORS in hostel,Medical Department,Low,curated
+Routine eye checkup camp registration query,Medical Department,Low,curated
+First aid kit in Hostel B needs fresh band-aids,Medical Department,Low,curated
+General nutrition and diet query for hostel students,Medical Department,Low,curated
+Requesting blood group test schedule at college clinic,Medical Department,Low,curated
+Updating student emergency contact and allergy card,Medical Department,Low,curated
+Routine weight and BMI check at medical center,Medical Department,Low,curated
+Query about tetanus booster availability at infirmary,Medical Department,Low,curated
+Need adhesive tape and cotton roll for sports kit,Medical Department,Low,curated
+General medical leave form verification signature request,Medical Department,Low,curated
+Asking dental camp date at campus health center,Medical Department,Low,curated
+First aid box refilling needed in Chemistry Lab,Medical Department,Low,curated
+Routine vitamin supplement inquiry with clinic nurse,Medical Department,Low,curated
+Requesting duplicate medical clearance slip,Medical Department,Low,curated
+General hygiene awareness pamphlet request for hostel,Medical Department,Low,curated
+Routine BP checkup appointment for faculty member,Medical Department,Low,synthetic
+Asking infirmary weekend duty nurse schedule,Medical Department,Low,synthetic
+Need fresh bandages and antiseptic liquid for bus kit,Medical Department,Low,synthetic
+General query about campus ambulance helpline number,Medical Department,Low,synthetic
+Routine eyesight screening slot booking,Medical Department,Low,synthetic
+First aid kit restock request for Mechanical Workshop,Medical Department,Low,synthetic
+Updating medical allergy history in student health record,Medical Department,Low,synthetic
+General wellness checkup query before annual trek,Medical Department,Low,synthetic
+Requesting annual medical checkup stamp on ID card,Medical Department,Low,synthetic
+Asking timings for campus health vaccination drive,Medical Department,Low,synthetic
+Need spare ice pack in sports complex first aid room,Medical Department,Low,synthetic
+General health inquiry about seasonal flu camp,Medical Department,Low,synthetic
+Students fighting near college canteen creating panic,Security Department,High,curated
+Physical fight broke out between two groups in college ground,Security Department,High,curated
+Unknown person roaming inside Academic Block without ID card,Security Department,High,curated
+Stranger entered boys hostel corridor late at night,Security Department,High,curated
+Outsiders entered college campus and threatening students,Security Department,High,curated
+Trespassing reported behind Girls Hostel boundary wall,Security Department,High,curated
+Violent quarrel and assault near main college gate,Security Department,High,curated
+Ragging incident reported near mechanical workshop alley,Security Department,High,curated
+Unauthorized unknown person taking photos near girls hostel,Security Department,High,curated
+Suspicious stranger loitering outside exam hall building,Security Department,High,curated
+Group fight inside parking lot near Gate 1,Security Department,High,curated
+Intoxicated outsider arguing with security guard at entrance,Security Department,High,curated
+Harassment complaint against unknown person following students,Security Department,High,curated
+Laptop and bag stolen from library reading hall,Security Department,High,curated
+Mobile phone theft reported near basketball court,Security Department,High,curated
+Fights happening regularly outside college back gate,Security Department,High,synthetic
+Unknown person spotted inside college classroom block,Security Department,High,synthetic
+Unidentified intruder jumped over campus east fence,Security Department,High,synthetic
+Heated fight and pushing between students in Block C lobby,Security Department,High,synthetic
+Stranger refusing to show ID to campus security guard,Security Department,High,synthetic
+CCTV camera not recording at main entrance gate,Security Department,Medium,curated
+Security guard absent from Hostel B night duty post,Security Department,Medium,curated
+Two wheeler helmet stolen from student parking area,Security Department,Medium,curated
+Students tailgating outsiders through college entry turnstile,Security Department,Medium,curated
+Gate barrier arm stuck open allowing unchecked entry,Security Department,Medium,curated
+Campus patrol needed near sports complex after 8 PM,Security Department,Medium,curated
+Broken security floodlight near Girls Hostel main gate,Security Department,Medium,curated
+Suspicious parked bike without college sticker near Block D,Security Department,Medium,curated
+Verbal fight and disturbance near auditorium entrance,Security Department,Medium,synthetic
+Missing CCTV coverage in back corridor of Block A,Security Department,Medium,synthetic
+Requesting visitor gate pass procedure for parent entry,Security Department,Low,curated
+Inquiry about lost and found desk timings at security office,Security Department,Low,curated
+Need temporary vehicle entry pass for guest lecture,Security Department,Low,curated
+Asking rules for late evening campus entry verification,Security Department,Low,synthetic
+Requesting extra security patrol during annual college fest,Security Department,Low,synthetic
+Student feeling unwell and dizzy in classroom,Medical Department,Medium,curated
+Unwell student experiencing nausea and weakness,Medical Department,Medium,curated
+Not feeling well need medical checkup at infirmary,Medical Department,Medium,curated
+Feeling sick with headache and fatigue since morning,Medical Department,Medium,curated
+Fire broke out near Chemistry Lab corridor,Fire Department,High,curated
+Fire in college canteen kitchen near gas stove,Fire Department,High,curated
+Thick black smoke and fire inside electrical panel room,Fire Department,High,curated
+Fire alarm ringing continuously in Academic Block 1,Fire Department,High,curated
+Fire extinguisher missing or empty in Hostel Block B,Fire Department,High,curated
+Smoke detector triggered in library basement archive,Fire Department,High,curated
+Gas cylinder leak near hostel mess kitchen posing fire hazard,Fire Department,High,curated
+Small fire started in dry grass behind sports ground,Fire Department,High,curated
+Burning smell and flames coming from generator shed,Fire Department,High,curated
+Trash bin caught fire near campus parking area,Fire Department,High,curated
+Fire exit door blocked and jammed in Seminar Hall,Fire Department,High,curated
+Fire hose reel cabinet glass broken on 2nd floor,Fire Department,High,curated
+Sprinkler pipe leaking near Fire Safety panel in Block C,Fire Department,High,curated
+Smoke coming out of computer lab UPS rack,Fire Department,High,curated
+Fire drill siren malfunctioning in Main Building,Fire Department,Medium,curated
+Expired fire extinguisher cylinder needs refilling in Block D,Fire Department,Medium,curated
+Fire safety inspection overdue in Mechanical Workshop,Fire Department,Medium,curated
+Emergency fire exit sign light not glowing in corridor,Fire Department,Medium,curated
+Fire sand bucket missing near campus substation,Fire Department,Medium,curated
+Heat sensor blinking fault code in Physics Lab,Fire Department,Medium,curated
+Smoke exhaust fan jammed in basement cafeteria,Fire Department,Medium,curated
+Fire hydrant valve stiff and needs servicing near Gate 1,Fire Department,Medium,curated
+Fire alarm manual call point cover cracked in Hostel A,Fire Department,Medium,curated
+Fire blanket missing from Chemistry Lab safety cabinet,Fire Department,Medium,curated
+Requesting fire safety training session for hostel wardens,Fire Department,Low,curated
+Asking location of nearest fire assembly point map,Fire Department,Low,curated
+Fire extinguisher pressure gauge check needed in Library,Fire Department,Low,curated
+Need replacement fire exit route sticker on 3rd floor,Fire Department,Low,curated
+Fire outbreak reported near Workshop store room,Fire Department,High,synthetic
+Sudden fire in Hostel B corridor dustbin,Fire Department,High,synthetic
+Smoke and burning plastic smell in Auditorium backstage,Fire Department,High,synthetic
+Fire extinguisher seal broken on Ground Floor Block A,Fire Department,Medium,synthetic
+Fire alarm panel showing battery warning in Admin Block,Fire Department,Medium,synthetic
+Fire hose nozzle missing from Academic Block 3 cabinet,Fire Department,Medium,synthetic
+Routine fire safety audit request for new lab wing,Fire Department,Low,synthetic
+wifi down,IT Department,High,curated
+no internet,IT Department,High,curated
+slow wifi,IT Department,Medium,curated
+lan port dead,IT Department,Medium,curated
+erp login failed,IT Department,High,curated
+Wifi disconnecting every ten minutes in Academic Block 3,IT Department,Medium,curated
+Campus WiFi signal missing in Hostel Block C,IT Department,High,curated
+Ethernet cable loose in Computer Lab 2,IT Department,Medium,curated
+Projector HDMI port not detecting laptop in Room 405,IT Department,Medium,curated
+Smart board touch calibration broken in Seminar Hall,IT Department,Medium,curated
+College portal throwing 502 server error during registration,IT Department,High,curated
+Attendance portal not loading for faculty,IT Department,High,curated
+Student email password reset link expired immediately,IT Department,Low,curated
+Printer jam in Computer Center lab,IT Department,Low,curated
+Desktop monitor flickering in Programming Lab 1,IT Department,Medium,curated
+Keyboard keys stuck on workstation 14 in CAD Lab,IT Department,Low,curated
+Mouse cursor not moving on Lab 3 terminal,IT Department,Low,curated
+Router power adapter blinking red in Wing 2,IT Department,High,curated
+Network switch offline on 4th floor Academic Block 1,IT Department,High,curated
+DNS error when opening university exam website,IT Department,High,curated
+Biometric attendance machine offline at staff room,IT Department,Medium,curated
+Audio speaker system not connecting in Lecture Hall 6,IT Department,Medium,curated
+Need campus WiFi MAC address registration help,IT Department,Low,curated
+Requesting Python IDE update on Lab 4 PCs,IT Department,Low,curated
+LMS assignment upload failing with timeout,IT Department,High,curated
+Campus internet speed below 1 Mbps in Library,IT Department,Medium,curated
+WiFi password prompt looping on Android phones in Hostel A,IT Department,Medium,curated
+Server rack fan alarm beeping in IT Server Room,IT Department,High,curated
+Classroom PC stuck on Windows recovery screen,IT Department,Medium,curated
+Webcam missing on seminar room video conference unit,IT Department,Low,curated
+Scanner driver missing on admin office computer,IT Department,Low,curated
+VPN access not working for remote library journal search,IT Department,Medium,curated
+Microphone receiver not pairing with classroom PC,IT Department,Medium,curated
+WiFi access point hanging from ceiling bracket in Block 5,IT Department,High,curated
+Complete internet outage across Academic Block 7,IT Department,High,curated
+Slow ERP grade sheet download page,IT Department,Low,curated
+USB ports disabled on exam lab systems,IT Department,Medium,curated
+Duplicate student ID error in college ERP portal,IT Department,Medium,curated
+Firewall blocking educational GitHub downloads in lab,IT Department,Medium,curated
+Digital notice screen frozen in Main Lobby,IT Department,Low,curated
+Router reboot needed on Hostel D 2nd floor,IT Department,Medium,curated
+Network cable cut near Wing 4 corridor,IT Department,High,curated
+College official email inbox full warning,IT Department,Low,curated
+New faculty laptop setup with campus WiFi certificate,IT Department,Low,curated
+Projector remote batteries dead in Room 210,IT Department,Low,curated
+Antivirus expired alert popping up on Lab 2 computers,IT Department,Low,curated
+Live stream encoder crashing during guest lecture,IT Department,High,curated
+Online quiz platform unresponsive in Computer Lab,IT Department,High,curated
+Packet loss making video classes freeze in Block 8,IT Department,Medium,curated
+Requesting MATLAB license renewal on engineering lab PCs,IT Department,Low,curated
+power cut,Electrical Department,High,curated
+bulb fused,Electrical Department,Low,curated
+fan not working,Electrical Department,Medium,curated
+sparking wire,Electrical Department,High,curated
+switchboard broken,Electrical Department,High,curated
+Exposed live wire hanging near staircase in Academic Block 2,Electrical Department,High,curated
+Electric shock felt when touching lab switchboard,Electrical Department,High,curated
+Main MCB tripping repeatedly in Computer Lab 1,Electrical Department,High,curated
+Voltage fluctuation damaging equipment in Physics Lab,Electrical Department,High,curated
+Tube light flickering continuously in Classroom 104,Electrical Department,Low,curated
+Ceiling fan running very slow in Lecture Hall 3,Electrical Department,Medium,curated
+Power socket burnt and smelling near hostel bed,Electrical Department,High,curated
+Corridor streetlights completely off near Gate 2,Electrical Department,High,curated
+No electricity in Academic Block 4 since morning,Electrical Department,High,curated
+Switchboard faceplate cracked with loose wires inside,Electrical Department,High,curated
+Charging point dead near library reading desk,Electrical Department,Low,curated
+Three phase power outage in Mechanical Workshop,Electrical Department,High,curated
+Classroom ceiling fan making loud humming sound,Electrical Department,Medium,curated
+LED panel light dead in Seminar Room 1,Electrical Department,Low,curated
+Short circuit tripped entire floor power in Hostel E,Electrical Department,High,curated
+Electric meter box door broken outside Block 6,Electrical Department,Medium,curated
+Dim emergency light battery not charging in corridor,Electrical Department,Low,curated
+Plug point sparking whenever charger is inserted,Electrical Department,High,curated
+Fan regulator knob missing in Room 302,Electrical Department,Low,curated
+Inverter backup failed during power outage in Admin office,Electrical Department,High,curated
+Staircase light bulb burnt out on 3rd floor,Electrical Department,Low,curated
+Switch stuck in on position in Chemistry Lab,Electrical Department,Medium,curated
+Water cooler power cord frayed near canteen,Electrical Department,High,curated
+Earthing issue giving mild tingling on metal rack,Electrical Department,High,curated
+Transformer humming loudly behind Hostel A,Electrical Department,High,curated
+Extension board socket melted in Electronics Lab,Electrical Department,High,curated
+Porch light sensor staying on all afternoon,Electrical Department,Low,curated
+Classroom podium power outlet dead,Electrical Department,Medium,curated
+Exhaust fan motor dead in washroom electrical line,Electrical Department,Medium,curated
+Substation circuit breaker tripped during rain,Electrical Department,High,curated
+Stage spotlight fuse blown in Auditorium,Electrical Department,Medium,curated
+Wall switch sparking lightly when toggled,Electrical Department,High,curated
+Two ceiling fans stopped working in Room 501,Electrical Department,Medium,curated
+Streetlight pole wiring cover missing on pathway,Electrical Department,High,curated
+Bedside reading lamp switch broken in Wing 1,Electrical Department,Low,curated
+High voltage surge blew projector power supply,Electrical Department,High,curated
+Relay switch clicking loudly in distribution box,Electrical Department,Medium,curated
+Need new LED tube installed in dark basement corridor,Electrical Department,Medium,curated
+Socket faceplate loose on wall in Faculty Room,Electrical Department,Low,curated
+Backup generator changeover switch failed,Electrical Department,High,curated
+Electric bell timer not ringing between classes,Electrical Department,Low,curated
+Overloaded power strip smoking in staff cabin,Electrical Department,High,curated
+Parking floodlight bulb fused near Gate 1,Electrical Department,Low,curated
+Hallway dimmer switch jammed,Electrical Department,Low,curated
+Power phase missing in Academic Block 9 third floor,Electrical Department,High,curated
+pipe burst,Civil Department,High,curated
+water leak,Civil Department,Medium,curated
+no water,Civil Department,High,curated
+blocked drain,Civil Department,Medium,curated
+roof leaking,Civil Department,High,curated
+Main overhead water tank empty in Hostel B,Civil Department,High,curated
+Broken water tap flooding 2nd floor washroom,Civil Department,High,curated
+Sewage pipe overflowing behind campus canteen,Civil Department,High,curated
+Rainwater seeping through classroom ceiling in Block 3,Civil Department,High,curated
+Cracked plaster falling from corridor ceiling,Civil Department,High,curated
+Washbasin drain pipe leaking underneath sink,Civil Department,Medium,curated
+Toilet flush valve stuck and wasting water continuously,Civil Department,Medium,curated
+Clogged stormwater drain causing waterlogging on road,Civil Department,High,curated
+Dampness and peeling paint on Room 208 wall,Civil Department,Low,curated
+Drinking water fountain tap dripping constantly,Civil Department,Low,curated
+Bathroom pipe joint leaking onto hallway floor,Civil Department,Medium,curated
+Manhole cover cracked near Academic Block 5,Civil Department,High,curated
+Staircase concrete step chipped at edge,Civil Department,Medium,curated
+No water supply in Wing 3 since morning,Civil Department,High,curated
+Urinal drain pipe blocked in Boys washroom,Civil Department,Medium,curated
+Pavement interlocking blocks sunken near library steps,Civil Department,Low,curated
+Wall crack widening near seminar room window,Civil Department,Medium,curated
+Muddy water coming from hostel taps,Civil Department,High,curated
+Gutter downspout broken outside Block 2,Civil Department,Low,curated
+Basement parking wall leaking groundwater,Civil Department,Medium,curated
+Water pressure extremely low on 4th floor washrooms,Civil Department,Medium,curated
+Flush tank lid cracked in Girls washroom,Civil Department,Low,curated
+Underground water pipeline burst near sports field,Civil Department,High,curated
+Boundary wall brick section damaged near east gate,Civil Department,High,curated
+Shower head pipe broken in Hostel D bathroom,Civil Department,Medium,curated
+Wet ceiling patch growing above Chemistry Lab,Civil Department,High,curated
+Drainage grating missing in courtyard walkway,Civil Department,High,curated
+Cement plaster flaking off pillars in porch,Civil Department,Low,curated
+Kitchen sink trap clogged in mess dishwashing area,Civil Department,Medium,curated
+Tap handle spinning loosely without shutting off water,Civil Department,Medium,curated
+Roof waterproofing damaged causing drips in top floor,Civil Department,High,curated
+Open drain pit emitting sewer backup near Hostel C,Civil Department,High,curated
+Rainwater pooling on basketball court edge due to slope,Civil Department,Low,curated
+Handwash tap sensor pipe disconnected,Civil Department,Low,curated
+Main supply valve leaking near pump room,Civil Department,High,curated
+Balcony drainage hole clogged with silt,Civil Department,Low,curated
+Cistern overflow pipe pouring water onto walkway,Civil Department,Medium,curated
+Concrete ramp railing base loose near entrance,Civil Department,Medium,curated
+No drinking water in Academic Block 10 cooler line,Civil Department,High,curated
+Bathroom floor drain backed up in Hostel F,Civil Department,High,curated
+External wall cracks need cement grouting,Civil Department,Low,curated
+PVC pipe cracked behind washroom partition,Civil Department,Medium,curated
+Overhead tank float valve broken causing overflow,Civil Department,High,curated
+Water seepage ruining plaster near auditorium back wall,Civil Department,Medium,curated
+Sidewalk curb broken near parking exit,Civil Department,Low,curated
+lift stuck,Mechanical Department,High,curated
+elevator not working,Mechanical Department,High,curated
+pump broken,Mechanical Department,High,curated
+lathe fault,Mechanical Department,Medium,curated
+generator noise,Mechanical Department,Medium,curated
+Students stuck inside Academic Block 1 elevator,Mechanical Department,High,curated
+Lift stopped between 2nd and 3rd floor with lights flickering,Mechanical Department,High,curated
+Elevator call button on ground floor unresponsive,Mechanical Department,Medium,curated
+Main diesel generator failing to crank during power outage,Mechanical Department,High,curated
+Booster water pump vibrating loudly and leaking seal,Mechanical Department,High,curated
+Lathe spindle bearing overheating in Mechanical Workshop,Mechanical Department,High,curated
+Milling machine feed gear slipping during lab practical,Mechanical Department,Medium,curated
+Air compressor safety valve releasing air continuously,Mechanical Department,High,curated
+Boiler thermostat stuck causing excess steam in Hostel A,Mechanical Department,High,curated
+Hydraulic lift platform not rising in workshop bay,Mechanical Department,Medium,curated
+Motorized rolling shutter jammed halfway at garage,Mechanical Department,Medium,curated
+Submersible borewell pump tripped overload relay,Mechanical Department,High,curated
+HVAC central chiller pressure gauge showing fault,Mechanical Department,High,curated
+Workshop overhead crane hoist chain stiff,Mechanical Department,Medium,curated
+Exhaust blower belt snapped on Chemistry fume hood,Mechanical Department,High,curated
+Cold room compressor cycling off every two minutes,Mechanical Department,Medium,curated
+Elevator door sensors failing to reopen when obstructed,Mechanical Department,High,curated
+Solar water heater circulation pump stopped,Mechanical Department,Medium,curated
+Diesel generator exhaust smoke leaking into yard,Mechanical Department,High,curated
+Drill press chuck wobbling in Engineering Workshop,Mechanical Department,Medium,curated
+Central HVAC air handling unit rattling in Auditorium,Mechanical Department,Medium,curated
+Lift emergency intercom button dead inside cabin,Mechanical Department,High,curated
+Water pump priming valve leaking in basement,Mechanical Department,Medium,curated
+Welding fume extractor fan stopped spinning,Mechanical Department,Medium,curated
+Heat exchanger pipe vibrating heavily in Thermal Lab,Mechanical Department,Medium,curated
+Mechanical turnstile gear grinding at library entrance,Mechanical Department,Low,curated
+Geyser thermostat tripping in Hostel G bathroom,Mechanical Department,Medium,curated
+Elevator floor leveling off by three inches on 4th floor,Mechanical Department,High,curated
+Compressor tank drain cock rusted and dripping,Mechanical Department,Low,curated
+Centrifugal pump impeller making metallic scraping noise,Mechanical Department,High,curated
+Air handling duct damper stuck closed in Seminar Hall,Mechanical Department,Medium,curated
+Pedestal grinder wheel guard loose in workshop,Mechanical Department,High,curated
+Generator coolant level low warning light on,Mechanical Department,High,curated
+Hydraulic press oil seal weeping slightly,Mechanical Department,Low,curated
+Lift fan not rotating inside elevator cabin,Mechanical Department,Low,curated
+Workshop bench vice screw stripped,Mechanical Department,Low,curated
+Boiler pressure gauge needle stuck at zero,Mechanical Department,High,curated
+Blower motor bearing squealing in mess kitchen hood,Mechanical Department,Medium,curated
+Cooling tower fan blades unbalanced in utility block,Mechanical Department,Medium,curated
+CNC coolant pump motor humming without flow,Mechanical Department,Medium,curated
+Automatic sliding gate chain came off sprocket,Mechanical Department,Medium,curated
+Elevator jerky braking on downward travel,Mechanical Department,High,curated
+Pressure pump switch failing to cut off at tank full,Mechanical Department,High,curated
+Gym cable pulley machine frayed steel wire,Mechanical Department,High,curated
+Routine lubrication needed on workshop shaper machine,Mechanical Department,Low,curated
+hostel room issue,Hostel Department,Medium,curated
+broken bed,Hostel Department,Medium,curated
+mess food bad,Hostel Department,High,curated
+almirah jammed,Hostel Department,Medium,curated
+hostel lock broken,Hostel Department,High,curated
+Hostel Block B main entrance latch broken overnight,Hostel Department,High,curated
+Roommate locked inside Hostel room 204 due to jammed bolt,Hostel Department,High,curated
+Hostel mess dinner served undercooked rice and stale rotis,Hostel Department,High,curated
+Insect found in hostel mess breakfast dal,Hostel Department,High,curated
+Bunk bed top rail loose in Hostel Block C room 110,Hostel Department,High,curated
+Hostel warden office unreachable for medical leave pass,Hostel Department,Medium,curated
+Laundry washing machine leaking soapy water in Hostel A,Hostel Department,Medium,curated
+Hostel study table drawer fallen off track in room 306,Hostel Department,Low,curated
+Mattress springs poking through in Hostel D room 215,Hostel Department,Low,curated
+Curtain rod bracket missing in Girls Hostel room 108,Hostel Department,Low,curated
+Hostel cupboard key lost and lock stuck,Hostel Department,Medium,curated
+Common room TV and carrom equipment damaged in Hostel E,Hostel Department,Low,curated
+Hostel room allotment swap request pending with warden,Hostel Department,Low,curated
+Mosquito net torn on Hostel F room 402 window,Hostel Department,Medium,curated
+Hostel mess drinking water glasses unclean,Hostel Department,Medium,curated
+Hostel corridor biometric attendance device offline,Hostel Department,Medium,curated
+Broken chair in Hostel Block G study room,Hostel Department,Low,curated
+Wing 2 dormitory door hinges squeaking loudly,Hostel Department,Low,curated
+Wing 4 student hostel room window latch snapped,Hostel Department,Medium,curated
+Hostel room ceiling fan wobbling in Hostel H room 112,Hostel Department,Medium,curated
+Hostel mess dining bench unstable and tilting,Hostel Department,Medium,curated
+Pillow and bedsheet replacement needed in Hostel I,Hostel Department,Low,curated
+Hostel balcony railing loose on 2nd floor,Hostel Department,High,curated
+Hostel guest room booking inquiry for visiting parents,Hostel Department,Low,curated
+Hot water timing in hostel bathroom too short in winter,Hostel Department,Medium,curated
+Hostel room door stopper broken causing wall dent,Hostel Department,Low,curated
+Clothes drying rack collapsed on Hostel B terrace,Hostel Department,Low,curated
+Hostel mess serving line slow causing students to miss class,Hostel Department,Medium,curated
+Hostel bathroom mirror cracked in Wing 1,Hostel Department,Medium,curated
+Night curfew biometric gate not scanning hostel ID,Hostel Department,High,curated
+Wardrobe shelf bracket snapped inside Hostel room 411,Hostel Department,Low,curated
+Wing 3 hostel room mattress damp from window spray,Hostel Department,Medium,curated
+Hostel common room AC remote missing,Hostel Department,Low,curated
+Towel hook detached in Hostel C washroom,Hostel Department,Low,curated
+Hostel shoe rack broken near ground floor lobby,Hostel Department,Low,curated
+Hostel mess tea urn tap leaking hot water,Hostel Department,High,curated
+Room 119 Hostel A door lock cylinder jammed,Hostel Department,High,curated
+Hostel reading room chair cushion torn,Hostel Department,Low,curated
+Ironing table burnt and wobbly in Hostel laundry room,Hostel Department,Medium,curated
+Late night noise disturbance in Hostel Block D corridor,Hostel Department,Medium,curated
+Hostel room window pane cracked in Wing 5,Hostel Department,Medium,curated
+Hostel mess menu feedback not being updated,Hostel Department,Low,curated
+Duplicate room key request for Hostel B room 203,Hostel Department,Low,curated
+Hostel water dispenser empty since evening,Hostel Department,Medium,curated
+Hostel wardrobe door hanging off top hinge,Hostel Department,Medium,curated
+book missing,Library Department,Low,curated
+library fine error,Library Department,Medium,curated
+opac not working,Library Department,Medium,curated
+reading hall noisy,Library Department,Low,curated
+journal access down,Library Department,High,curated
+Database IEEE Xplore remote login failing for students,Library Department,High,curated
+Returned textbook still showing overdue fine on library card,Library Department,Medium,curated
+Library barcode scanner not reading student ID cards,Library Department,Medium,curated
+Required Operating Systems reference books all out of stock,Library Department,Medium,curated
+Library reading room chairs have broken armrests,Library Department,Low,curated
+Photocopy machine out of toner at library copy desk,Library Department,Low,curated
+Quiet zone in library 2nd floor constantly noisy,Library Department,Medium,curated
+Springer digital journal portal throwing access denied error,Library Department,High,curated
+Book drop box jammed at central library entrance,Library Department,Medium,curated
+Library OPAC catalog search screen frozen,Library Department,Medium,curated
+Requesting previous year question papers archive upload,Library Department,Low,curated
+Pages torn out of Algorithms textbook in reserve section,Library Department,Medium,curated
+Library main entrance glass door hinges loose,Library Department,High,curated
+RFID security gate at library exit beeping falsely,Library Department,Medium,curated
+Library locker keys missing for bags deposit counter,Library Department,Low,curated
+Computer terminal 6 in digital library won't boot,Library Department,Medium,curated
+Reading hall desk power sockets not working for laptops,Library Department,Medium,curated
+Library membership renewal stuck on pending status,Library Department,Low,curated
+New edition Machine Learning books requested for shelf,Library Department,Low,curated
+Newspaper rack missing daily English newspapers,Library Department,Low,curated
+Library issue counter queue too long during exam week,Library Department,Medium,curated
+Library e-book PDF download link broken,Library Department,Medium,curated
+Study cubicle lamp flickering in library reference room,Library Department,Low,curated
+Broken shelf divider causing books to topple in Row 7,Library Department,Medium,curated
+Requesting extended library hours before semester finals,Library Department,Low,curated
+Library book reservation SMS alert not received,Library Department,Low,curated
+Thesis archive binding loose in research section,Library Department,Low,curated
+No librarian available at evening return desk,Library Department,Medium,curated
+Wrong ISBN cataloged for Database Management book,Library Department,Low,curated
+Library bag counter token numbers missing,Library Department,Low,curated
+Digital library headphones broken on audio station 3,Library Department,Low,curated
+Library printer out of paper near reference desk,Library Department,Low,curated
+Emergency exit inside library reading hall locked,Library Department,High,curated
+Library magazine rack wobbling near corridor,Library Department,Low,curated
+Library fine payment receipt not generated online,Library Department,Medium,curated
+Student borrowing limit wrongly capped at two books,Library Department,Medium,curated
+Reference encyclopedia volume missing from shelf B2,Library Department,Low,curated
+Library Wi-Fi captive portal blocking e-journal site,Library Department,Medium,curated
+Plagiarism checker Turnitin login expired for research desk,Library Department,High,curated
+Library reading table surface scratched and splintered,Library Department,Low,curated
+Dusty book stacks in library basement section,Library Department,Low,curated
+Book renewal button missing on student library portal,Library Department,Medium,curated
+Library projector unavailable for research orientation,Library Department,Low,curated
+Inter-library loan request delayed over two weeks,Library Department,Medium,curated
+Library turnstile scanner rejecting valid smart ID,Library Department,Medium,curated
+bus late,Transport Department,Medium,curated
+bus breakdown,Transport Department,High,curated
+parking issue,Transport Department,Low,curated
+tire puncture,Transport Department,High,curated
+rash driving,Transport Department,High,curated
+College Bus 4 broke down midway on Highway Route 2,Transport Department,High,curated
+Shuttle bus driver driving recklessly and overspeeding,Transport Department,High,curated
+Bus Route 5 skipped morning pickup stop without notice,Transport Department,High,curated
+Front tire punctured on Campus Bus 2 near Gate 1,Transport Department,High,curated
+Overcrowding in morning shuttle leaving students stranded,Transport Department,High,curated
+Bus pass renewal form stuck at transport office,Transport Department,Low,curated
+Student parking area full with cars blocking two-wheelers,Transport Department,Medium,curated
+Broken seat belt in College Van 2,Transport Department,High,curated
+Bus window glass jammed open during heavy rain,Transport Department,Medium,curated
+Evening shuttle bus departed ten minutes before schedule,Transport Department,Medium,curated
+Parking sticker verification booth empty at Gate 2,Transport Department,Low,curated
+Bus brakes squealing loudly on Route 7 shuttle,Transport Department,High,curated
+E-rickshaw shuttle battery died near Academic Block 8,Transport Department,Medium,curated
+Transport timetable PDF outdated on college website,Transport Department,Low,curated
+Driver using mobile phone while driving College Bus 6,Transport Department,High,curated
+Bus door hydraulic lock not closing properly while moving,Transport Department,High,curated
+Two-wheeler parking shed roof sheet rattling in wind,Transport Department,Low,curated
+Extra evening shuttle needed after 5 PM lab classes,Transport Department,Medium,curated
+GPS bus tracker app showing bus stuck at depot,Transport Department,Low,curated
+Campus shuttle seat cushion torn with exposed frame,Transport Department,Low,curated
+Speed breaker near Gate 1 unmarked and damaging bikes,Transport Department,Medium,curated
+Bus AC vents blowing hot air inside Route 1 coach,Transport Department,Medium,curated
+Duplicate transport ID card request pending,Transport Department,Low,curated
+Fuel smell noticeable inside College Bus 3,Transport Department,High,curated
+Bicycle stand railing bent in student parking lot,Transport Department,Low,curated
+Bus wiper blades worn out during monsoon rain,Transport Department,High,curated
+Transport helpline phone never picked up in morning,Transport Department,Medium,curated
+Shuttle stop shelter bench missing near Hostel A,Transport Department,Low,curated
+Bus headlights dim during evening return trip,Transport Department,High,curated
+Parking lane markings completely faded in Lot B,Transport Department,Low,curated
+College van rear door handle snapped off,Transport Department,Medium,curated
+Requesting route change approval for new semester,Transport Department,Low,curated
+Bus exhaust emitting thick black smoke at campus stop,Transport Department,Medium,curated
+Unauthorized car parked in reserved faculty parking slot,Transport Department,Medium,curated
+Bus step footrest rusted and sharp,Transport Department,High,curated
+Shuttle bus arriving 25 minutes late every Tuesday,Transport Department,Medium,curated
+Lost bag left on Route 4 bus needs transport check,Transport Department,Medium,curated
+Air pressure low on rear wheel of College Van 1,Transport Department,Medium,curated
+Parking barrier arm hitting bike mirrors at Gate 2,Transport Department,High,curated
+Bus first aid kit empty in Route 8 bus,Transport Department,Medium,curated
+Need weekend shuttle schedule for library visitors,Transport Department,Low,curated
+Bus interior roof lights not working on night trip,Transport Department,Low,curated
+Driver rude to students checking bus route stop,Transport Department,Medium,curated
+Tire tread completely bald on Shuttle Bus 5,Transport Department,High,curated
+No shelter sign board at new campus bus pickup bay,Transport Department,Low,curated
+ac broken,Maintenance Department,Medium,curated
+ac not working,Maintenance Department,Medium,curated
+broken chair,Maintenance Department,Low,curated
+broken tile,Maintenance Department,Medium,curated
+door jammed,Maintenance Department,Medium,curated
+AC not cooling in Lecture Hall 201 during afternoon class,Maintenance Department,Medium,curated
+Split AC leaking water down classroom wall in Block 5,Maintenance Department,Medium,curated
+Classroom AC compressor not turning on in Room 304,Maintenance Department,Medium,curated
+Window AC making rattling noise in Faculty Cabin 12,Maintenance Department,Low,curated
+Broken floor tiles creating trip hazard in Academic Block 4,Maintenance Department,High,curated
+Ceiling tile dangling loosely above back row in Room 108,Maintenance Department,High,curated
+Classroom wooden bench plank cracked with protruding nail,Maintenance Department,High,curated
+Whiteboard stand wobbling and falling in Seminar Room 3,Maintenance Department,High,curated
+Classroom door closer broken slamming door loudly,Maintenance Department,Medium,curated
+Window glass latch snapped letting wind and rain inside,Maintenance Department,Medium,curated
+Teacher podium drawer jammed in Auditorium,Maintenance Department,Low,curated
+Loose desk bolt catching clothes in Exam Hall 2,Maintenance Department,Low,curated
+Broken notice board glass frame in Academic Block 2,Maintenance Department,Medium,curated
+Lab stool seat detached in Chemistry Lab 1,Maintenance Department,Medium,curated
+Projector screen pull-down spring stuck in Room 412,Maintenance Department,Low,curated
+Door lock cylinder jammed in Department Staff Room,Maintenance Department,Medium,curated
+Auditorium seat cushion springs poking through,Maintenance Department,Medium,curated
+Venetian blinds cord snapped in Computer Lab 2,Maintenance Department,Low,curated
+Corridor handrail bracket detached on 2nd floor stairs,Maintenance Department,High,curated
+Sliding partition door stuck between Hall A and Hall B,Maintenance Department,Medium,curated
+Broken marble tile at main academic entrance steps,Maintenance Department,High,curated
+Blackboard chalk tray bent and sharp in Room 115,Maintenance Department,Low,curated
+Classroom chair backrest snapped in Academic Block 6,Maintenance Department,Low,curated
+Broken glass pane in Academic Block 8 corridor window,Maintenance Department,High,curated
+AC remote missing and unit stuck at 16 degrees in Lab 3,Maintenance Department,Low,curated
+Swollen wooden classroom door scraping floor hard,Maintenance Department,Medium,curated
+Cupboard door handle broken in Dean office,Maintenance Department,Low,curated
+Stage wooden step creaking and cracked in Auditorium,Maintenance Department,High,curated
+Door rubber stopper missing behind Seminar Room door,Maintenance Department,Low,curated
+Locker padlock hasp bent in sports changing room,Maintenance Department,Low,curated
+Two classroom AC units tripping room power when on,Maintenance Department,High,curated
+Broken plastic chair stacked near Exam Hall corridor,Maintenance Department,Low,curated
+AC air filter clogged and blowing dusty air in Room 209,Maintenance Department,Medium,curated
+Loose ceramic tile rocking near lecture hall door,Maintenance Department,Medium,curated
+Whiteboard marker tray fell off wall in Room 504,Maintenance Department,Low,curated
+dirty washroom,Sanitation & Cleanliness,High,curated
+garbage overflowing,Sanitation & Cleanliness,High,curated
+bad smell,Sanitation & Cleanliness,Medium,curated
+classroom dirty,Sanitation & Cleanliness,Low,curated
+mosquito problem,Sanitation & Cleanliness,High,curated
+Washroom on 3rd floor Academic Block 2 filthy and uncleaned,Sanitation & Cleanliness,High,curated
+Garbage bins overflowing outside Hostel B entrance,Sanitation & Cleanliness,High,curated
+Dead rodent foul odor behind canteen kitchen,Sanitation & Cleanliness,High,curated
+Mosquito breeding in stagnant puddle near sports complex,Sanitation & Cleanliness,High,curated
+Sanitary pad disposal bin overflowing in Girls washroom,Sanitation & Cleanliness,High,curated
+Broken glass shards scattered near basketball court,Sanitation & Cleanliness,High,curated
+Dusty benches and chalk dust piling up in Room 205,Sanitation & Cleanliness,Low,curated
+Stray dog feces on main walkway near Academic Block 1,Sanitation & Cleanliness,Medium,curated
+No liquid soap or handwash in boys washroom,Sanitation & Cleanliness,Low,curated
+Canteen tables sticky and not wiped between lunch shifts,Sanitation & Cleanliness,Medium,curated
+Trash bags torn open by crows near Gate 2,Sanitation & Cleanliness,Medium,curated
+Spider webs and thick dust on ceiling corners of Seminar Hall,Sanitation & Cleanliness,Low,curated
+Toilet seats stained and stinking in Hostel C 1st floor,Sanitation & Cleanliness,High,curated
+Waste paper piled up outside Computer Lab 3,Sanitation & Cleanliness,Low,curated
+Pigeon droppings covering Academic Block 5 balcony,Sanitation & Cleanliness,Medium,curated
+Water cooler tray slimy with algae near Library,Sanitation & Cleanliness,High,curated
+Fogging needed urgently in Wing 2 due to dengue mosquitoes,Sanitation & Cleanliness,High,curated
+Muddy footprints across entire ground floor lobby,Sanitation & Cleanliness,Low,curated
+Food waste rotting in open bin near hostel mess,Sanitation & Cleanliness,High,curated
+Washbasin stained with pan spit in Boys washroom,Sanitation & Cleanliness,Medium,curated
+Sweeper absent for three days on Hostel D 2nd floor,Sanitation & Cleanliness,Medium,curated
+Wet slippery floor with no caution sign outside toilet,Sanitation & Cleanliness,High,curated
+Dustbins missing inside Classroom 401 and 402,Sanitation & Cleanliness,Low,curated
+Cockroaches spotted near mess kitchen storage,Sanitation & Cleanliness,High,curated
+Plastic wrappers littering campus amphitheater steps,Sanitation & Cleanliness,Low,curated
+Stagnant water in flower pots attracting mosquitoes,Sanitation & Cleanliness,Medium,curated
+Washroom exhaust vent coated in thick black dust,Sanitation & Cleanliness,Low,curated
+Foul smell coming from blocked urinal trap in Block 6,Sanitation & Cleanliness,High,curated
+Deep cleaning needed in Auditorium after annual event,Sanitation & Cleanliness,Medium,curated
+Vomit spill on 2nd floor staircase needs urgent mopping,Sanitation & Cleanliness,High,curated
+Trash bin lid broken allowing flies inside hostel lobby,Sanitation & Cleanliness,Medium,curated
+Overgrown weeds behind Academic Block 11,Sanitation & Cleanliness,Low,curated
+Lab waste bin overflowing with chemical paper towels,Sanitation & Cleanliness,Medium,curated
+Mirrors smudged and dirty in main building washroom,Sanitation & Cleanliness,Low,curated
+Sanitation trolley blocking corridor near Wing 3,Sanitation & Cleanliness,Low,curated
+Need extra dustbins near outdoor snack stall,Sanitation & Cleanliness,Low,curated
+Mold smell inside basement reading room,Sanitation & Cleanliness,Medium,curated
+Puddles of soapy mop water left on slippery stairs,Sanitation & Cleanliness,High,curated
+Compost pit behind boys hostel smelling badly,Sanitation & Cleanliness,High,curated
+Bird nest debris blocking window AC ledge,Sanitation & Cleanliness,Low,curated
+Sanitizer dispenser empty at medical waiting room,Sanitation & Cleanliness,Medium,curated
+Dry leaves piled up near parking gate,Sanitation & Cleanliness,Low,curated
+Canteen dustbin attracting stray dogs and flies,Sanitation & Cleanliness,High,curated
+Classrooms on 4th floor not swept since Monday,Sanitation & Cleanliness,Medium,curated
+Toilet flush water dirty and washroom unhygienic,Sanitation & Cleanliness,High,curated
+fight in college,Security Department,High,curated
+unknown person,Security Department,High,curated
+theft reported,Security Department,High,curated
+ragging complaint,Security Department,High,curated
+cctv broken,Security Department,Medium,curated
+Physical fight between seniors and juniors near Gate 2,Security Department,High,curated
+Unknown outsider entered Girls Hostel wing without permission,Security Department,High,curated
+Armed stranger spotted near campus boundary wall,Security Department,High,curated
+Student mobile phone stolen from desk during break,Security Department,High,curated
+Backpack with laptop stolen from sports complex locker,Security Department,High,curated
+Group of outsiders creating ruckus in college parking,Security Department,High,curated
+Harassment and stalking complaint near library exit,Security Department,High,curated
+Ragging of first year students behind Hostel A,Security Department,High,curated
+Security guard sleeping on duty at night gate post,Security Department,Medium,curated
+CCTV camera blind spot near bike parking shed,Security Department,Medium,curated
+Unauthorized person filming students without consent,Security Department,High,curated
+Bicycle stolen from Hostel C stand overnight,Security Department,Medium,curated
+Drunk individual shouting near main campus entrance,Security Department,High,curated
+Heated argument turning violent outside canteen,Security Department,High,curated
+Trespasser climbed over back fence near Workshop,Security Department,High,curated
+ID card checking skipped at main pedestrian gate,Security Department,Medium,curated
+Suspicious unattended bag left in Academic Block 3 lobby,Security Department,High,curated
+Threatening messages and intimidation near hostel gate,Security Department,High,curated
+Security boom barrier broken allowing unverified cars in,Security Department,Medium,curated
+Female security guard absent at Girls Hostel reception,Security Department,High,curated
+Unknown man loitering outside classrooms on 3rd floor,Security Department,High,curated
+Helmet theft happening frequently in student parking,Security Department,Medium,curated
+Guard post floodlight off leaving back gate pitch dark,Security Department,Medium,curated
+Requesting CCTV footage review for stolen calculator,Security Department,Medium,curated
+Student assaulted near sports field bleachers,Security Department,High,curated
+Tailgating outsiders sneaking past hostel turnstile,Security Department,Medium,curated
+Verbal abuse and bullying inside Wing 4 common area,Security Department,High,curated
+Security patrol absent around Girls Hostel perimeter at night,Security Department,High,curated
+Two outsiders arguing with gatekeeper over entry pass,Security Department,Medium,curated
+Lost wallet handed in at security desk inquiry,Security Department,Low,curated
+Guest vehicle entry pass procedure clarification,Security Department,Low,curated
+Requesting security escort for late evening lab departure,Security Department,Low,curated
+Night entry register missing at Gate 1 kiosk,Security Department,Low,curated
+Need temporary visitor badge for alumni visit,Security Department,Low,curated
+Asking lost and found office hours at main gate,Security Department,Low,curated
+Campus patrol requested during inter-college tournament,Security Department,Low,curated
+CCTV monitor screen blank in security control cabin,Security Department,High,curated
+Broken padlock on rooftop access door creating security risk,Security Department,High,curated
+Strangers gathering near dark alley behind Block 10,Security Department,High,curated
+Attempted break-in at department store room lock,Security Department,High,curated
+Security intercom phone disconnected at Gate 2,Security Department,Medium,curated
+Student wallet and cash stolen from hostel room,Security Department,High,curated
+Fights breaking out regularly at hostel mess queue,Security Department,High,curated
+Unverified delivery riders roaming inside academic floors,Security Department,Medium,curated
+Broken fence wire near north playground perimeter,Security Department,High,curated
+fire,Fire Department,High,curated
+smoke,Fire Department,High,curated
+fire alarm,Fire Department,High,curated
+gas leak,Fire Department,High,curated
+fire extinguisher,Fire Department,Medium,curated
+Fire flames seen coming from Chemistry Lab store,Fire Department,High,curated
+Thick smoke filling 2nd floor corridor in Academic Block 2,Fire Department,High,curated
+LPG gas cylinder leaking in hostel mess kitchen,Fire Department,High,curated
+Fire broke out inside electrical transformer shed,Fire Department,High,curated
+Smoke alarm siren ringing nonstop in Library basement,Fire Department,High,curated
+Trash bin on fire next to student parking area,Fire Department,High,curated
+Burning rubber smell and smoke from server room UPS,Fire Department,High,curated
+Fire exit door bolted shut in Auditorium balcony,Fire Department,High,curated
+Dry grass fire spreading near campus boundary fence,Fire Department,High,curated
+Canteen kitchen stove caught sudden grease fire,Fire Department,High,curated
+Fire extinguisher pressure needle in red zone on 3rd floor,Fire Department,Medium,curated
+CO2 fire extinguisher missing from Computer Lab 1,Fire Department,High,curated
+Sprinkler head leaking above fire panel in Block 4,Fire Department,Medium,curated
+Fire hose reel nozzle missing in Hostel A corridor,Fire Department,Medium,curated
+Smoke detector blinking red fault in Seminar Hall,Fire Department,Medium,curated
+Expired ABC fire cylinder needs replacement in Block 7,Fire Department,Medium,curated
+Emergency fire exit illuminated sign dead in staircase,Fire Department,Medium,curated
+Fire sand buckets empty outside generator yard,Fire Department,Medium,curated
+Fire alarm glass break panel cracked in Hostel C,Fire Department,Medium,curated
+Burning paper smell inside basement archive room,Fire Department,High,curated
+Flames spotted in workshop scrap bin near welding bay,Fire Department,High,curated
+Fire hydrant water valve jammed near Academic Block 1,Fire Department,High,curated
+Fire blanket missing from Organic Chemistry Lab,Fire Department,Medium,curated
+Heat detector dislodged from kitchen ceiling,Fire Department,Medium,curated
+Fire pump pressure drop alarm sounding in basement,Fire Department,High,curated
+Smoldering cigarette caused smoke in hostel dustbin,Fire Department,High,curated
+Smoke exhaust fan failing to start in cafeteria hood,Fire Department,Medium,curated
+Fire escape staircase blocked by broken furniture,Fire Department,High,curated
+Need fire safety mock drill schedule for hostel students,Fire Department,Low,curated
+Requesting fire assembly point signboard near Block 12,Fire Department,Low,curated
+Annual fire safety certificate inspection query,Fire Department,Low,curated
+Asking where nearest fire extinguisher is in Wing 2,Fire Department,Low,curated
+Fire exit route map faded in Hostel D lobby,Fire Department,Low,curated
+Requesting fire safety demo for new lab assistants,Fire Department,Low,curated
+Routine fire alarm battery check requested for Admin Block,Fire Department,Low,curated
+Smoke coming from AC outdoor unit in Block 9,Fire Department,High,curated
+Oil fire risk near mechanical boiler burner,Fire Department,High,curated
+Gas smell reported near canteen back entrance,Fire Department,High,curated
+Fire cabinet glass shattered on 1st floor Wing 1,Fire Department,Medium,curated
+Fire sprinkler pipe rusting near parking ceiling,Fire Department,Medium,curated
+Fire extinguisher wall bracket loose in Library,Fire Department,Low,curated
+False fire alarm going off every night in Block 3,Fire Department,Medium,curated
+Fire safety manual call point missing cover,Fire Department,Medium,curated
+Short circuit sparked small fire in notice board wiring,Fire Department,High,curated
+Urgent fire brigade access lane blocked by parked cars,Fire Department,High,curated
+Girl having severe period cramps and pain in classroom,Medical Department,High,curated
+Periods started unexpectedly need medical pad and help,Medical Department,Medium,curated
+Student experiencing painful periods and dizziness in college,Medical Department,High,curated
+Menstrual cramps and nausea need infirmary rest,Medical Department,Medium,curated
+Need emergency sanitary pad at college medical room,Medical Department,Medium,curated
+Heavy bleeding during periods student feeling weak,Medical Department,High,curated

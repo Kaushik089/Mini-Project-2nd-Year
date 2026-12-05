@@ -1,0 +1,414 @@
+{
+  "dataset_audit": {
+    "raw_rows": 1065,
+    "null_rows_dropped": 0,
+    "duplicate_rows_dropped": 0,
+    "usable_rows": 1065,
+    "data_sources": {
+      "curated": 918,
+      "synthetic": 147
+    },
+    "department_counts": {
+      "Medical Department": 130,
+      "IT Department": 85,
+      "Electrical Department": 85,
+      "Civil Department": 85,
+      "Mechanical Department": 85,
+      "Hostel Department": 85,
+      "Library Department": 85,
+      "Transport Department": 85,
+      "Maintenance Department": 85,
+      "Sanitation & Cleanliness": 85,
+      "Security Department": 85,
+      "Fire Department": 85
+    }
+  },
+  "train_test_split": {
+    "department": "80/20 stratified",
+    "medical_urgency": "75/25 stratified",
+    "general_priority": "80/20 stratified"
+  },
+  "selected_department_model": "calibrated_linear_svc",
+  "department_comparison": {
+    "logistic_regression": {
+      "accuracy": 0.8284,
+      "precision": 0.8408,
+      "recall": 0.8284,
+      "f1_score": 0.8292
+    },
+    "calibrated_linear_svc": {
+      "accuracy": 0.8431,
+      "precision": 0.8476,
+      "recall": 0.8431,
+      "f1_score": 0.8428
+    },
+    "naive_bayes": {
+      "accuracy": 0.7794,
+      "precision": 0.7941,
+      "recall": 0.7794,
+      "f1_score": 0.7787
+    }
+  },
+  "department_per_class": {
+    "Civil Department": {
+      "precision": 0.7059,
+      "recall": 0.7059,
+      "f1_score": 0.7059,
+      "support": 17
+    },
+    "Electrical Department": {
+      "precision": 0.8,
+      "recall": 0.9412,
+      "f1_score": 0.8649,
+      "support": 17
+    },
+    "Fire Department": {
+      "precision": 1.0,
+      "recall": 0.8824,
+      "f1_score": 0.9375,
+      "support": 17
+    },
+    "Hostel Department": {
+      "precision": 0.8333,
+      "recall": 0.8824,
+      "f1_score": 0.8571,
+      "support": 17
+    },
+    "IT Department": {
+      "precision": 0.9375,
+      "recall": 0.8824,
+      "f1_score": 0.9091,
+      "support": 17
+    },
+    "Library Department": {
+      "precision": 0.8,
+      "recall": 0.9412,
+      "f1_score": 0.8649,
+      "support": 17
+    },
+    "Maintenance Department": {
+      "precision": 0.7895,
+      "recall": 0.8824,
+      "f1_score": 0.8333,
+      "support": 17
+    },
+    "Mechanical Department": {
+      "precision": 0.7333,
+      "recall": 0.6471,
+      "f1_score": 0.6875,
+      "support": 17
+    },
+    "Medical Department": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 17
+    },
+    "Sanitation & Cleanliness": {
+      "precision": 0.9286,
+      "recall": 0.7647,
+      "f1_score": 0.8387,
+      "support": 17
+    },
+    "Security Department": {
+      "precision": 0.7059,
+      "recall": 0.7059,
+      "f1_score": 0.7059,
+      "support": 17
+    },
+    "Transport Department": {
+      "precision": 0.9375,
+      "recall": 0.8824,
+      "f1_score": 0.9091,
+      "support": 17
+    }
+  },
+  "department_labels": [
+    "Civil Department",
+    "Electrical Department",
+    "Fire Department",
+    "Hostel Department",
+    "IT Department",
+    "Library Department",
+    "Maintenance Department",
+    "Mechanical Department",
+    "Medical Department",
+    "Sanitation & Cleanliness",
+    "Security Department",
+    "Transport Department"
+  ],
+  "department_confusion_matrix": [
+    [
+      12,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      15,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      2,
+      11,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      17,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      13,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      12,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      15
+    ]
+  ],
+  "top_misclassifications": [
+    {
+      "actual": "Civil Department",
+      "predicted": "Electrical Department",
+      "count": 2
+    },
+    {
+      "actual": "IT Department",
+      "predicted": "Library Department",
+      "count": 2
+    },
+    {
+      "actual": "Mechanical Department",
+      "predicted": "Maintenance Department",
+      "count": 2
+    },
+    {
+      "actual": "Security Department",
+      "predicted": "Library Department",
+      "count": 2
+    },
+    {
+      "actual": "Transport Department",
+      "predicted": "Security Department",
+      "count": 2
+    },
+    {
+      "actual": "Civil Department",
+      "predicted": "Hostel Department",
+      "count": 1
+    },
+    {
+      "actual": "Civil Department",
+      "predicted": "Mechanical Department",
+      "count": 1
+    },
+    {
+      "actual": "Civil Department",
+      "predicted": "Security Department",
+      "count": 1
+    },
+    {
+      "actual": "Electrical Department",
+      "predicted": "Civil Department",
+      "count": 1
+    },
+    {
+      "actual": "Fire Department",
+      "predicted": "Mechanical Department",
+      "count": 1
+    },
+    {
+      "actual": "Fire Department",
+      "predicted": "Security Department",
+      "count": 1
+    },
+    {
+      "actual": "Hostel Department",
+      "predicted": "Maintenance Department",
+      "count": 1
+    }
+  ],
+  "medical_urgency_model": {
+    "accuracy": 0.697,
+    "precision": 0.7071,
+    "recall": 0.697,
+    "f1_score": 0.6906,
+    "critical_recall": 0.75,
+    "critical_precision": 0.6667,
+    "critical_f1": 0.7059,
+    "test_rows": 33,
+    "per_class": {
+      "Critical": {
+        "precision": 0.6667,
+        "recall": 0.75,
+        "f1_score": 0.7059,
+        "support": 8
+      },
+      "High": {
+        "precision": 0.5,
+        "recall": 0.375,
+        "f1_score": 0.4286,
+        "support": 8
+      },
+      "Low": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1_score": 0.8571,
+        "support": 8
+      },
+      "Medium": {
+        "precision": 0.6667,
+        "recall": 0.8889,
+        "f1_score": 0.7619,
+        "support": 9
+      }
+    }
+  },
+  "general_priority_model": {
+    "accuracy": 0.6043,
+    "precision": 0.5951,
+    "recall": 0.6043,
+    "f1_score": 0.5961
+  }
+}
